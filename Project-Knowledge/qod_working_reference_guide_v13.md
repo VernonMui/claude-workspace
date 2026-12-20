@@ -238,22 +238,22 @@ These are my rules, in my words. I have not verified from this chat that the rep
 **Where the files live (folders in workflow order).**
 
 ```
-QOD_System_Package/
-  0_Start_Here/                 README_QOD_File_Map_v7.md, QOD_Step_By_Step_v5.md
-  1_Airtable_Setup_and_Entry/   qod_airtable_build_guide_v8.md, qod_report_design_spec_v15.md
-  2_Run_It_and_View_Output/     generate_qod_report_v9.py, QOD_S4_Airtable.csv,
-                                QOD_Entry_Change_Log_v1.md, QOD_Output_Package_v9_QOD_S4_Airtable/
-  3_Rules_and_Design/           this guide, QOD_Project_Instructions_v3.md,
-                                qod_report_questions_scenarios_v5.md, qod_paper_reporting_process_v3.md
-  4_Thesis_Chapters/            Analysis/, Results/, Discussion/
+claude-workspace/
+  0-Start-Here/               README_QOD_File_Map_v7.md, QOD_Step_By_Step_v5.md
+  1-Enter-Data-in-Airtable/   qod_airtable_build_guide_v8.md, qod_report_design_spec_v15.md
+  2-Export-Data-and-Run/      generate_qod_report_v9.py, QOD_S4_Airtable.csv, QOD_Entry_Change_Log_v1.md
+  3-Results/                  QOD_Output_Package_v9_QOD_S4_Airtable/ (moved here from folder 2 after each run)
+  Project-Knowledge/          this guide, QOD_Project_Instructions_v3.md,
+                              qod_report_questions_scenarios_v5.md, qod_paper_reporting_process_v3.md
+  Thesis/                     Analysis/, Results/, Discussion/
 ```
 
-**Suggested use in the repository (not tested).** `3_Rules_and_Design` is the core reference context, so it can go in `Project-Knowledge/` (for example `Project-Knowledge/QOD/`). Folders 0, 1, and 2 can go in a working folder such as `QOD/`, and `4_Thesis_Chapters` in `Thesis/`. Folder names have no spaces so that they work in Git and in VS Code.
+**In the repository (set up 2026-12-20).** The rules and background files are the core reference context, so they sit in `Project-Knowledge/`. The thesis drafts sit in `Thesis/`. The script writes each new output package next to itself, in `2-Export-Data-and-Run/`; move it into `3-Results/`. Folder names have no spaces so that they work in Git and in VS Code.
 
 **What to give a new chat.**
 
 * **Always:** this guide (v13), the design spec (v15), the Airtable build guide (v8), the README (v7), the script (v9), and the latest CSV. The guide carries the talking rules (section 14), so the chat starts with them.
 * **When you run QOD:** `QOD_Step_By_Step_v5.md`.
 * **When you work on the question wording or check counts by hand:** `qod_report_questions_scenarios_v5.md` and `qod_paper_reporting_process_v3.md`.
-* **When you write chapters:** the thesis drafts in `4_Thesis_Chapters` (Analysis v3, Results v6, Discussion v5), `QOD_Entry_Change_Log_v1.md` for the Methods, and the literature review.
+* **When you write chapters:** the thesis drafts in `Thesis` (Analysis v3, Results v6, Discussion v5), `QOD_Entry_Change_Log_v1.md` for the Methods, and the literature review.
 * **Not needed:** the Output Package (the script rebuilds it from the CSV), and any retired version.

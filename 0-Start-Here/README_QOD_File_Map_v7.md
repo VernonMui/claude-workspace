@@ -16,56 +16,57 @@ The **Output Package** is only the folder the script writes for one run, named a
 ## Folder map (in the order of the work)
 
 ```
-QOD_System_Package/
-  0_Start_Here/
+claude-workspace/
+  0-Start-Here/                                 (read these first)
     README_QOD_File_Map_v7.md
     QOD_Step_By_Step_v5.md
-  1_Airtable_Setup_and_Entry/                   (step 1: build Airtable, learn the entry rules)
+  1-Enter-Data-in-Airtable/                     (step 1: build Airtable, learn the entry rules)
     qod_airtable_build_guide_v8.md
     qod_report_design_spec_v15.md
-  2_Run_It_and_View_Output/                     (steps 2 to 4: export, run, view)
+  2-Export-Data-and-Run/                        (steps 2 and 3: save the export, run the script)
     generate_qod_report_v9.py
     QOD_S4_Airtable.csv                         (latest export, corrected)
     QOD_Entry_Change_Log_v1.md                  (what was corrected, and why)
-    QOD_Output_Package_v9_QOD_S4_Airtable/      (made by the script)
+    Archive/                                    (older CSVs; not needed to run)
+  3-Results/                                    (step 4: open and read the results)
+    QOD_Output_Package_v9_QOD_S4_Airtable/      (made by the script; move each new one here)
       00_START_HERE_v9.html
       1_Results_and_Visuals/                    (pick what you need)
       2_How_To_Guides/
       3_Backend_and_Checks/                     (good to have; has student codes)
-    Archive/                                    (older CSVs and packages; not needed to run)
-  3_Rules_and_Design/                           (researcher only)
+  Project-Knowledge/                            (researcher only: rules and background)
     qod_working_reference_guide_v13.md
     QOD_Project_Instructions_v3.md
     qod_report_questions_scenarios_v5.md
     qod_paper_reporting_process_v3.md
-  4_Thesis_Chapters/                            (researcher only)
+  Thesis/                                       (researcher only)
     Analysis/qod_analysis_chapter_draft_v3.md
     Results/qod_results_chapter_draft_v6.md
     Discussion/qod_discussion_draft_v5.md
-  Retired/                                      (older versions, kept, not deleted; not in the zip)
+  Retired/                                      (older versions, kept, not deleted; not in the repository yet)
 ```
 
-**The workflow, in four steps.** (1) Enter your observations in Airtable using the entry rules (folder 1). (2) Export the table as a CSV and save it next to the script (folder 2). (3) Run the script (folder 2). (4) Open `00_START_HERE_v9.html` in the package it made (folder 2). Folders 3 and 4 are for the researcher.
+**The workflow, in four steps.** (1) Enter your observations in Airtable using the entry rules (folder 1). (2) Export the table as a CSV and save it next to the script (folder 2). (3) Run the script (folder 2). The script writes its package next to itself, in folder 2; move that package into folder 3. (4) Open `00_START_HERE_v9.html` in the package (folder 3). `Project-Knowledge` and `Thesis` are for the researcher.
 
 ## Every file: purpose, how it helps, where it serves
 
 | File | Purpose | How it helps | Where it serves |
 |---|---|---|---|
-| `README_QOD_File_Map_v7.md` | Map and decisions log | Tells you which file is current and what each is for | `0_Start_Here/` |
-| `QOD_Step_By_Step_v5.md` | Instructions from Airtable to results and visuals, for a first-time reader | Removes guessing at each step; separates files you pick from files that are only good to have | `0_Start_Here/` |
-| `qod_airtable_build_guide_v8.md` | Builds the Airtable, the Entry check formula, optional automations | Field names, formulas, and a test set whose counts were checked with the script | `1_Airtable_Setup_and_Entry/` |
-| `qod_report_design_spec_v15.md` | The report and data rules, including the six entry rules | Lets anyone rebuild the Airtable and report the same way | `1_Airtable_Setup_and_Entry/` |
-| `generate_qod_report_v9.py` | The report script | Turns the CSV into the whole output package with one click | `2_Run_It_and_View_Output/` |
-| `QOD_S4_Airtable.csv` | Your latest data export (corrected) | The only input to the script | `2_Run_It_and_View_Output/` |
-| `QOD_Entry_Change_Log_v1.md` | The 11 rows corrected after the first export, with old and new values and the rule for each | Lets a write-up say how many entries were corrected and why. The reasons from the paper sheet are still to be added | `2_Run_It_and_View_Output/` |
-| `QOD_Output_Package_v9_<csv name>/` | Everything one run makes, in three groups | One organized folder per export, never overwritten | `2_Run_It_and_View_Output/` |
-| `qod_working_reference_guide_v13.md` | Rules, decisions, writing principles, talking rules, repository rules, folder structure, and the file list for a new chat | Brings a new chat or reader up to date | `3_Rules_and_Design/` (researcher only) |
-| `QOD_Project_Instructions_v3.md` | Short rules to paste into the Claude Project's Instructions field | Makes every chat in the project start with the talking and repository rules | `3_Rules_and_Design/` |
-| `qod_report_questions_scenarios_v5.md` | Rules for the report's questions | Shows what triggers each question and what is built | `3_Rules_and_Design/` |
-| `qod_paper_reporting_process_v3.md` | By-hand counting | Checks the script's counts on a sample. Covers sections 1 to 6 only | `3_Rules_and_Design/` |
-| `qod_analysis_chapter_draft_v3.md` | Analysis chapter, about 8 pages | Panel-by-panel reading, graded claims, teacher next steps | `4_Thesis_Chapters/Analysis/` |
-| `qod_results_chapter_draft_v6.md` | Findings only | The Results text | `4_Thesis_Chapters/Results/` |
-| `qod_discussion_draft_v5.md` | Interpretation | The Discussion text | `4_Thesis_Chapters/Discussion/` |
+| `README_QOD_File_Map_v7.md` | Map and decisions log | Tells you which file is current and what each is for | `0-Start-Here/` |
+| `QOD_Step_By_Step_v5.md` | Instructions from Airtable to results and visuals, for a first-time reader | Removes guessing at each step; separates files you pick from files that are only good to have | `0-Start-Here/` |
+| `qod_airtable_build_guide_v8.md` | Builds the Airtable, the Entry check formula, optional automations | Field names, formulas, and a test set whose counts were checked with the script | `1-Enter-Data-in-Airtable/` |
+| `qod_report_design_spec_v15.md` | The report and data rules, including the six entry rules | Lets anyone rebuild the Airtable and report the same way | `1-Enter-Data-in-Airtable/` |
+| `generate_qod_report_v9.py` | The report script | Turns the CSV into the whole output package with one click | `2-Export-Data-and-Run/` |
+| `QOD_S4_Airtable.csv` | Your latest data export (corrected) | The only input to the script | `2-Export-Data-and-Run/` |
+| `QOD_Entry_Change_Log_v1.md` | The 11 rows corrected after the first export, with old and new values and the rule for each | Lets a write-up say how many entries were corrected and why. The reasons from the paper sheet are still to be added | `2-Export-Data-and-Run/` |
+| `QOD_Output_Package_v9_<csv name>/` | Everything one run makes, in three groups | One organized folder per export, never overwritten | `3-Results/` (the script writes it in `2-Export-Data-and-Run/`; move it) |
+| `qod_working_reference_guide_v13.md` | Rules, decisions, writing principles, talking rules, repository rules, folder structure, and the file list for a new chat | Brings a new chat or reader up to date | `Project-Knowledge/` (researcher only) |
+| `QOD_Project_Instructions_v3.md` | Short rules to paste into the Claude Project's Instructions field | Makes every chat in the project start with the talking and repository rules | `Project-Knowledge/` |
+| `qod_report_questions_scenarios_v5.md` | Rules for the report's questions | Shows what triggers each question and what is built | `Project-Knowledge/` |
+| `qod_paper_reporting_process_v3.md` | By-hand counting | Checks the script's counts on a sample. Covers sections 1 to 6 only | `Project-Knowledge/` |
+| `qod_analysis_chapter_draft_v3.md` | Analysis chapter, about 8 pages | Panel-by-panel reading, graded claims, teacher next steps | `Thesis/Analysis/` |
+| `qod_results_chapter_draft_v6.md` | Findings only | The Results text | `Thesis/Results/` |
+| `qod_discussion_draft_v5.md` | Interpretation | The Discussion text | `Thesis/Discussion/` |
 
 **Inside the Output Package.** Group A, results and visuals (`1_Results_and_Visuals`): the Teacher Report (`.md` and `.html`), the One-Page Class Sheet, and the Question Explorer. Group B, how-to guides (`2_How_To_Guides`): the Analysis Guide and the Classroom Use Guide. Group C, backend and checks (`3_Backend_and_Checks`): the Data Sheet and the Data Checks. The Start Here page gives the purpose, use, and home of each.
 
@@ -76,7 +77,7 @@ QOD_System_Package/
 * **Always:** `qod_working_reference_guide_v13.md`, `qod_report_design_spec_v15.md`, `qod_airtable_build_guide_v8.md`, this README, `generate_qod_report_v9.py`, and the latest CSV. The reference guide carries the talking rules (section 14) and the repository rules (section 15).
 * **When you run QOD:** `QOD_Step_By_Step_v5.md`.
 * **When you work on question wording or check counts by hand:** `qod_report_questions_scenarios_v5.md` and `qod_paper_reporting_process_v3.md`.
-* **When you write chapters:** the three drafts in `4_Thesis_Chapters`, `QOD_Entry_Change_Log_v1.md`, and the literature review.
+* **When you write chapters:** the three drafts in `Thesis`, `QOD_Entry_Change_Log_v1.md`, and the literature review.
 * **Not needed:** the Output Package (the script rebuilds it from the CSV) and anything in `Retired/` or `Archive/`.
 * **Also:** paste `QOD_Project_Instructions_v3.md` into the Project's Instructions field, so the rules apply to every chat without anyone attaching them. The field was empty when last checked.
 
@@ -124,7 +125,9 @@ QOD_System_Package/
 47. **The corrected export is the data.** 11 of 108 rows were corrected to follow the six entry rules. Teacher level judged is 91 of 108, peer 90, and Session 4 has 3 of 27 opportunities with a NO entry. The Results (v6), Analysis (v3), and Discussion (v5) drafts were rewritten from it. The old export and its package are in `Archive/`.
 48. **Statements that changed with the corrected export:** peer support in Session 4 is not shown to be lower than Session 3 (the possible ranges overlap, 3 to 6 and 6); Session 4 was not fully judged (24 of 27); the fall in opportunities with a NO entry did not continue (9, 8, 0, 3 of 27); the 2 difficulty events that counted as "support not judged" now count as "no help recorded" (4 of 54 had no help recorded). Statements about U falling in Session 4, no code predominating in synthesis, and the difficulty not being concentrated in a few students did not change.
 49. **The entry change log** (`QOD_Entry_Change_Log_v1.md`) holds every correction made after the first export, with old and new values and the rule that required it. The reason from the paper sheet is added by the observer.
-50. **Folders follow the order of the work,** with numbers and no spaces in their names so that they work in Git and VS Code: `0_Start_Here`, `1_Airtable_Setup_and_Entry`, `2_Run_It_and_View_Output`, `3_Rules_and_Design`, `4_Thesis_Chapters`. The design spec moved with the build guide, because the two are used together.
+50. **Folders follow the order of the work,** with numbers and no spaces in their names so that they work in Git and VS Code: `0_Start_Here`, `1_Airtable_Setup_and_Entry`, `2_Run_It_and_View_Output`, `Project-Knowledge/Design`, `4_Thesis_Chapters`. The design spec moved with the build guide, because the two are used together.
+52. **Simpler folders (2026-12-20).** The kit now sits directly in the repository in six folders: `0-Start-Here`, `1-Enter-Data-in-Airtable`, `2-Export-Data-and-Run`, `3-Results`, `Project-Knowledge` (the rules and background), and `Thesis` (the chapter drafts). Results have their own folder so that the three steps (enter, export and run, read the results) each have one. The script still writes its package next to itself, so each new package is moved from folder 2 to folder 3. File names did not change. This replaces the folder names in 50.
+
 51. **Everyday words for actions** (for example, "delete", not "clear out") is rule 13 in the reference guide (section 14) and part of rule 1 in the Project Instructions.
 
 ## Still to build

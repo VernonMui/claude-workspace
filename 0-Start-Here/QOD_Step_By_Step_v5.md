@@ -20,7 +20,7 @@
 
 1. **Python.** Open VS Code, open the Terminal (View menu), and type `python --version` (on a Mac, `python3 --version`). If you get an error, install Python from python.org and tick "Add Python to PATH." The script uses only built-in Python, so nothing else needs installing.
 2. **VS Code** with the Python extension.
-3. **Folder `2_Run_It_and_View_Output`.** Put `generate_qod_report_v9.py` in it. This is the folder where you will save your CSV and where the output package appears.
+3. **Folder `2-Export-Data-and-Run`.** Put `generate_qod_report_v9.py` in it. This is the folder where you will save your CSV and where the output package first appears.
 4. **Settings, once.** Open the script and edit the block near the top: `COMPONENT_STEPS` (what each part of the routine asks of students), `SESSIONS_PRACTICED_BEFORE_RECORDING`, and, if you need them, the coverage thresholds, `REPORT_MODE`, `PERCENT_MIN_TOTAL`, and `CONSENTED_STUDENTS` (leave as `None` to include everyone).
 5. **Airtable.** If you have not built it yet, follow `qod_airtable_build_guide_v8.md`. It gives every field, option, and formula, and a test set with known answers.
 
@@ -75,13 +75,13 @@ If you are both the teacher and the observer, you always know whether you helped
 
 **Step 3. Download.** Click the name of the view and choose **Download CSV**. If you do not see that option, tell me what the menu shows.
 
-**Step 4. Save it in `2_Run_It_and_View_Output`.** Give it a name with "QOD" or "Airtable" in it, such as `QOD_S4_Airtable.csv`. Move older CSVs into a folder named `Archive` inside it (make the folder if it is not there). If two CSVs are in the folder, the script uses the most recently saved one and prints its name.
+**Step 4. Save it in `2-Export-Data-and-Run`.** Give it a name with "QOD" or "Airtable" in it, such as `QOD_S4_Airtable.csv`. Move older CSVs into a folder named `Archive` inside it (make the folder if it is not there). If two CSVs are in the folder, the script uses the most recently saved one and prints its name.
 
 ## Part D. Run the script
 
-**Step 5.** In VS Code, open the `2_Run_It_and_View_Output` folder, click `generate_qod_report_v9.py`, and click the Run button (the triangle, top right). *You should see* in the terminal: "Using data file: ...", "Output package written to: ...", and "Researcher checks: N entries flagged."
+**Step 5.** In VS Code, open the `2-Export-Data-and-Run` folder, click `generate_qod_report_v9.py`, and click the Run button (the triangle, top right). *You should see* in the terminal: "Using data file: ...", "Output package written to: ...", and "Researcher checks: N entries flagged."
 
-**Step 6.** Open `QOD_Output_Package_v9_<csv name>/00_START_HERE_v9.html` in a browser. It lists every file and gives the reading order. The package folder is named after your CSV, so a new export never overwrites an older package.
+**Step 6.** Move the new `QOD_Output_Package_v9_<csv name>` folder from `2-Export-Data-and-Run` into `3-Results`. Then open its `00_START_HERE_v9.html` in a browser. It lists every file and gives the reading order. The package folder is named after your CSV, so a new export never overwrites an older package.
 
 ## Part E. Use the package: pick what you need, and know what is good to have
 
@@ -156,8 +156,9 @@ The folders follow the order of the work:
 
 | Folder | What you do there |
 |---|---|
-| `0_Start_Here` | Read the README and this guide. |
-| `1_Airtable_Setup_and_Entry` | Build the Airtable and learn the entry rules (build guide and design spec). |
-| `2_Run_It_and_View_Output` | Save the exported CSV, run the script, and open the output package it makes. |
-| `3_Rules_and_Design` | Researcher only: the rules, decisions, and by-hand checks. |
-| `4_Thesis_Chapters` | Researcher only: the Analysis, Results, and Discussion drafts. |
+| `0-Start-Here` | Read the README and this guide. |
+| `1-Enter-Data-in-Airtable` | Build the Airtable and learn the entry rules (build guide and design spec). |
+| `2-Export-Data-and-Run` | Save the exported CSV and run the script. |
+| `3-Results` | Move the package the script made here, then open it. |
+| `Project-Knowledge` | Researcher only: the rules, decisions, and by-hand checks. |
+| `Thesis` | Researcher only: the Analysis, Results, and Discussion drafts. |

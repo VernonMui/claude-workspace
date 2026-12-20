@@ -2,7 +2,7 @@
 
 **Purpose:** lets someone build the QOD Airtable from scratch, so that its export works with the Python report script.
 **How it helps:** every field name, option, and formula below matches the real export, and the test data has known expected counts.
-**Where it serves:** the folder `1_Airtable_Setup_and_Entry`. Share it with `qod_report_design_spec_v15.md` and ask an AI to walk the builder through it step by step.
+**Where it serves:** the folder `1-Enter-Data-in-Airtable`. Share it with `qod_report_design_spec_v15.md` and ask an AI to walk the builder through it step by step.
 
 **What was checked, and what was not.** I cannot build inside an Airtable account. I checked this guide four ways: the field names match the headers of a real 108-row export; the old Entry check formula, rewritten in Python, reproduced Airtable's own "OK" on all 108 rows; the new Entry check formula (section 2), rewritten in Python, flags 12 of the 108 rows (15 entries in the script's checks file, because some rows have more than one problem), and those are the rows that break the rules in section 1; and the test data in section 5 gives every expected count when run through the Python report script. The formulas and the automations in section 6 still need a test inside Airtable (section 5 shows how).
 
