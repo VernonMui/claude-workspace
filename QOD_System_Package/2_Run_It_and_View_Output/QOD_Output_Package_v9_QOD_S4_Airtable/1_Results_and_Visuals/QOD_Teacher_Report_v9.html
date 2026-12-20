@@ -1,0 +1,488 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>QOD Teacher Report</title><style>
+body{font-family:Georgia,'Times New Roman',serif;max-width:900px;margin:24px auto;padding:0 18px;color:#111;line-height:1.45;font-size:15px}
+h1{font-size:23px;margin-bottom:6px} h2{font-size:18px;border-bottom:1px solid #999;padding-bottom:3px;margin-top:30px}
+h3{font-size:15px;margin-top:20px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:10px 0}
+th,td{border:1px solid #888;padding:4px 6px;text-align:left;vertical-align:top} th{background:#eee}
+figure{margin:12px 0;padding:0} figure svg{width:100%;height:auto}
+ul,ol{margin-top:4px} li{margin-bottom:4px} code{font-family:Consolas,monospace;font-size:12.5px}
+hr{margin:26px 0} p.sub{font-size:12.5px;color:#444;margin:2px 0 10px 0}
+@media print{body{margin:0;max-width:none;font-size:12.5px} h2{page-break-after:avoid} table,figure{page-break-inside:avoid}}
+</style></head><body><h1>QOD Teacher Report</h1>
+<p><strong>Dataset scope:</strong> 108 opportunities across 4 sessions (Session 1, Session 2, Session 3, Session 4) and 9 focal students (S01, S02, S03, S04, S05, S06, S07, S08, S09) from <code>QOD_S4_Airtable.csv</code>.</p>
+<p><strong>Report version:</strong> v9 (generate_qod_report_v9.py).</p>
+<p><strong>Coverage:</strong> initial performance recorded in 94 of 108 (87%, Partial); teacher support judged in 91 of 108 (84%, Partial); peer support judged in 90 of 108 (83%, Partial). See section 1.</p>
+<p><strong>Routine practice:</strong> the routine was practiced for 4 sessions before recording began (entered by the researcher in the script settings). QOD is intended for a routine that has been modeled and practiced before recording. This report assumes that and does not check it.</p>
+<p><strong>Units:</strong> An <em>opportunity</em> is one focal student in one component and one session. A <em>difficulty event</em> is an opportunity with at least one difficulty code. A <em>support event</em> is a teacher support row at level 1 or 2, or a peer support row at level 1 to 3. A difficulty event is <em>followed by help</em> if either support level is 1 or higher; it has <em>no help recorded</em> if both support levels are 0; and <em>support not judged</em> means no help was recorded and at least one support level was NO.</p>
+<h2>How to read this report</h2>
+<p>Each section answers one question a teacher can ask. Read section 1 first, because it shows how much of the routine could be observed, and every count depends on that. Each section starts with its purpose, weight, and risk, and has a short key: what it shows, how to read it, and what it cannot tell you. Percentages appear only in sentences, and only when the total is 20 or more. Tables show counts. Data checks for the researcher are in a separate file.</p>
+<p><strong>What 0, NO, and Not Recorded mean.</strong> Three different things can go unseen, and the report keeps them apart.</p>
+<ul>
+<li><strong>Initial performance Not Recorded:</strong> the first attempt was not seen, so it is not known whether there was a difficulty. Section 1 counts these.
+</li>
+<li><strong>Support level NO:</strong> whether that source (teacher or peer) helped could not be seen or judged. Section 1 counts these, and they widen the possible ranges.
+</li>
+<li><strong>Response After Support NO:</strong> help was seen, but not what followed it. Section 4 counts these.
+</li>
+</ul>
+<p>A support level of <strong>0</strong> means that source was seen and gave no help. So "no help recorded" means no help was seen. It does not show that nobody helped after the observer moved on. When a difficulty had no help, no field records whether it was resolved or whether the observer left before it ended, so the report cannot separate those cases. The observer's notes (section 8) may.</p>
+<table><thead><tr><th>#</th><th>Question</th><th>Purpose</th><th>Weight</th></tr></thead><tbody>
+<tr><td>1</td><td>Can I trust this record?</td><td>Shows how much of the routine could be observed, so no count is misread.</td><td>Essential</td></tr>
+<tr><td>2</td><td>Where do students struggle?</td><td>Shows where in the routine, and in what form, difficulty appeared. The most actionable section.</td><td>Highest</td></tr>
+<tr><td>3</td><td>What help happened, and from whom?</td><td>Shows who helped and what the help was about. This is your central phenomenon, including natural peer support.</td><td>High</td></tr>
+<tr><td>4</td><td>What followed the help?</td><td>Shows whether the expected action was completed after help.</td><td>Medium</td></tr>
+<tr><td>5</td><td>Did it change across sessions?</td><td>Shows whether patterns changed from session to session.</td><td>High for studying change</td></tr>
+<tr><td>6</td><td>Is it a few students or many?</td><td>Shows whether to look at the routine or at particular students or pairings.</td><td>High</td></tr>
+<tr><td>7</td><td>Questions to consider</td><td>Gathers the most important questions in one place so you do not have to search for them.</td><td>High</td></tr>
+<tr><td>8</td><td>Observer notes</td><td>Shows the observer's own words, for context the codes cannot hold.</td><td>High</td></tr>
+</tbody></table>
+<h2>1. Can I trust this record? (coverage)</h2>
+<p class="sub"><strong>Purpose:</strong> Shows how much of the routine could be observed, so no count is misread. <strong>Weight:</strong> Essential. <strong>Risk:</strong> A count from a Low-coverage cell can be mistaken for the whole group.</p>
+<figure><svg viewBox="0 0 680 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coverage by session" font-family="Arial, Helvetica, sans-serif"><title>Coverage by session</title><text x="60" y="24" font-size="15" font-weight="bold" fill="#111">Coverage by session</text><line x1="60" y1="242.0" x2="660" y2="242.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="246.0" font-size="12" text-anchor="end" fill="#333">0</text><line x1="60" y1="210.0" x2="660" y2="210.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="214.0" font-size="12" text-anchor="end" fill="#333">5</text><line x1="60" y1="178.0" x2="660" y2="178.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="182.0" font-size="12" text-anchor="end" fill="#333">10</text><line x1="60" y1="146.0" x2="660" y2="146.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="150.0" font-size="12" text-anchor="end" fill="#333">15</text><line x1="60" y1="114.0" x2="660" y2="114.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="118.0" font-size="12" text-anchor="end" fill="#333">20</text><line x1="60" y1="82.0" x2="660" y2="82.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="86.0" font-size="12" text-anchor="end" fill="#333">25</text><line x1="60" y1="50.0" x2="660" y2="50.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="54.0" font-size="12" text-anchor="end" fill="#333">30</text><line x1="60" y1="242" x2="660" y2="242" stroke="#333" stroke-width="1.2"/><text x="16" y="146.0" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 16 146.0)">Opportunities</text><rect x="97.0" y="107.6" width="35.0" height="134.4" fill="#1f5f99"/><text x="114.5" y="103.6" font-size="12" text-anchor="middle" fill="#111">21</text><rect x="135.0" y="184.4" width="35.0" height="57.6" fill="#d98a0b"/><text x="152.5" y="180.4" font-size="12" text-anchor="middle" fill="#111">9</text><text x="135.0" y="260" font-size="12" text-anchor="middle" fill="#111">Session 1</text><rect x="247.0" y="101.2" width="35.0" height="140.8" fill="#1f5f99"/><text x="264.5" y="97.2" font-size="12" text-anchor="middle" fill="#111">22</text><rect x="285.0" y="190.8" width="35.0" height="51.2" fill="#d98a0b"/><text x="302.5" y="186.8" font-size="12" text-anchor="middle" fill="#111">8</text><text x="285.0" y="260" font-size="12" text-anchor="middle" fill="#111">Session 2</text><rect x="397.0" y="69.2" width="35.0" height="172.8" fill="#1f5f99"/><text x="414.5" y="65.2" font-size="12" text-anchor="middle" fill="#111">27</text><rect x="435.0" y="242.0" width="35.0" height="0.0" fill="#d98a0b"/><text x="452.5" y="238.0" font-size="12" text-anchor="middle" fill="#111">0</text><text x="435.0" y="260" font-size="12" text-anchor="middle" fill="#111">Session 3</text><rect x="547.0" y="88.4" width="35.0" height="153.6" fill="#1f5f99"/><text x="564.5" y="84.4" font-size="12" text-anchor="middle" fill="#111">24</text><rect x="585.0" y="222.8" width="35.0" height="19.2" fill="#d98a0b"/><text x="602.5" y="218.8" font-size="12" text-anchor="middle" fill="#111">3</text><text x="585.0" y="260" font-size="12" text-anchor="middle" fill="#111">Session 4</text><rect x="60" y="306" width="12" height="12" fill="#1f5f99"/><text x="77" y="316" font-size="12" fill="#111">Initial performance recorded</text><rect x="269.20000000000005" y="306" width="12" height="12" fill="#d98a0b"/><text x="286.20000000000005" y="316" font-size="12" fill="#111">At least one NO entry</text></svg></figure>
+<ul>
+<li><strong>What this shows:</strong> how much of the routine could be observed. Coverage is counted three ways: opportunities where <strong>initial performance</strong> was recorded, and opportunities where the <strong>teacher support</strong> level and the <strong>peer support</strong> level could be judged (not NO). NO means the observer could not observe or judge. It does not mean nothing happened.
+</li>
+<li><strong>How to read it:</strong> the labels are conventions set in the script. High is 90% or more, Partial is 75% to just under 90%, and Low is under 75%. They describe the record. They do not rule any count out. A count from a Low cell describes only the part that could be seen; section 5 shows how far the unobserved opportunities could change each count.
+</li>
+<li><strong>What it cannot tell you:</strong> what happened in the opportunities that could not be observed.
+</li>
+</ul>
+<ul>
+<li>Overall: initial performance recorded in 94 of 108 (87%, Partial); teacher support judged in 91 of 108 (84%, Partial); peer support judged in 90 of 108 (83%, Partial).
+</li>
+</ul>
+<table><thead><tr><th>Session</th><th>Initial performance recorded</th><th>Teacher support judged</th><th>Peer support judged</th></tr></thead><tbody>
+<tr><td>Session 1</td><td>21 of 27 (Partial)</td><td>19 of 27 (Low)</td><td>19 of 27 (Low)</td></tr>
+<tr><td>Session 2</td><td>22 of 27 (Partial)</td><td>21 of 27 (Partial)</td><td>20 of 27 (Low)</td></tr>
+<tr><td>Session 3</td><td>27 of 27 (High)</td><td>27 of 27 (High)</td><td>27 of 27 (High)</td></tr>
+<tr><td>Session 4</td><td>24 of 27 (Partial)</td><td>24 of 27 (Partial)</td><td>24 of 27 (Partial)</td></tr>
+</tbody></table>
+<table><thead><tr><th>Component</th><th>Initial performance recorded</th><th>Teacher support judged</th><th>Peer support judged</th></tr></thead><tbody>
+<tr><td>Individual response</td><td>36 of 36 (High)</td><td>36 of 36 (High)</td><td>35 of 36 (High)</td></tr>
+<tr><td>Synthesis</td><td>34 of 36 (High)</td><td>34 of 36 (High)</td><td>32 of 36 (Partial)</td></tr>
+<tr><td>Structured peer interaction</td><td>24 of 36 (Low)</td><td>21 of 36 (Low)</td><td>23 of 36 (Low)</td></tr>
+</tbody></table>
+<ul>
+<li>Low coverage in at least one measure: Synthesis in Session 1 (initial performance 7 of 9, teacher support 7 of 9, peer support 6 of 9), Structured peer interaction in Session 1 (initial performance 5 of 9, teacher support 3 of 9, peer support 4 of 9), Structured peer interaction in Session 2 (initial performance 4 of 9, teacher support 3 of 9, peer support 4 of 9), and Structured peer interaction in Session 4 (initial performance 6 of 9, teacher support 6 of 9, peer support 6 of 9).
+</li>
+</ul>
+<h2>2. Where do students struggle?</h2>
+<p class="sub"><strong>Purpose:</strong> Shows where in the routine, and in what form, difficulty appeared. The most actionable section. <strong>Weight:</strong> Highest. <strong>Risk:</strong> The number of difficulty events largely restates low initial performance, so read the code types. A code is not a cause.</p>
+<figure><svg viewBox="0 0 680 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Difficulty events by code and component" font-family="Arial, Helvetica, sans-serif"><title>Difficulty events by code and component</title><text x="60" y="24" font-size="15" font-weight="bold" fill="#111">Difficulty events by code and component</text><line x1="60" y1="242.0" x2="660" y2="242.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="246.0" font-size="12" text-anchor="end" fill="#333">0</text><line x1="60" y1="178.0" x2="660" y2="178.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="182.0" font-size="12" text-anchor="end" fill="#333">5</text><line x1="60" y1="114.0" x2="660" y2="114.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="118.0" font-size="12" text-anchor="end" fill="#333">10</text><line x1="60" y1="50.0" x2="660" y2="50.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="54.0" font-size="12" text-anchor="end" fill="#333">15</text><line x1="60" y1="242" x2="660" y2="242" stroke="#333" stroke-width="1.2"/><text x="16" y="146.0" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 16 146.0)">Difficulty events</text><rect x="84.0" y="62.8" width="35.0" height="179.2" fill="#1f5f99"/><text x="101.5" y="58.8" font-size="12" text-anchor="middle" fill="#111">14</text><rect x="122.0" y="139.6" width="35.0" height="102.4" fill="#d98a0b"/><text x="139.5" y="135.6" font-size="12" text-anchor="middle" fill="#111">8</text><rect x="160.0" y="75.6" width="35.0" height="166.4" fill="#3b8c5a"/><text x="177.5" y="71.6" font-size="12" text-anchor="middle" fill="#111">13</text><rect x="198.0" y="203.6" width="35.0" height="38.4" fill="#8a5a9e"/><text x="215.5" y="199.6" font-size="12" text-anchor="middle" fill="#111">3</text><text x="160.0" y="260" font-size="12" text-anchor="middle" fill="#111">Individual</text><text x="160.0" y="274" font-size="12" text-anchor="middle" fill="#111">response</text><rect x="284.0" y="165.2" width="35.0" height="76.8" fill="#1f5f99"/><text x="301.5" y="161.2" font-size="12" text-anchor="middle" fill="#111">6</text><rect x="322.0" y="203.6" width="35.0" height="38.4" fill="#d98a0b"/><text x="339.5" y="199.6" font-size="12" text-anchor="middle" fill="#111">3</text><rect x="360.0" y="190.8" width="35.0" height="51.2" fill="#3b8c5a"/><text x="377.5" y="186.8" font-size="12" text-anchor="middle" fill="#111">4</text><rect x="398.0" y="178.0" width="35.0" height="64.0" fill="#8a5a9e"/><text x="415.5" y="174.0" font-size="12" text-anchor="middle" fill="#111">5</text><text x="360.0" y="260" font-size="12" text-anchor="middle" fill="#111">Synthesis</text><rect x="484.0" y="178.0" width="35.0" height="64.0" fill="#1f5f99"/><text x="501.5" y="174.0" font-size="12" text-anchor="middle" fill="#111">5</text><rect x="522.0" y="62.8" width="35.0" height="179.2" fill="#d98a0b"/><text x="539.5" y="58.8" font-size="12" text-anchor="middle" fill="#111">14</text><rect x="560.0" y="242.0" width="35.0" height="0.0" fill="#3b8c5a"/><text x="577.5" y="238.0" font-size="12" text-anchor="middle" fill="#111">0</text><rect x="598.0" y="229.2" width="35.0" height="12.8" fill="#8a5a9e"/><text x="615.5" y="225.2" font-size="12" text-anchor="middle" fill="#111">1</text><text x="560.0" y="260" font-size="12" text-anchor="middle" fill="#111">Structured peer</text><text x="560.0" y="274" font-size="12" text-anchor="middle" fill="#111">interaction</text><rect x="60" y="306" width="12" height="12" fill="#1f5f99"/><text x="77" y="316" font-size="12" fill="#111">U: possible misunderstanding of the instruction</text><rect x="390.8" y="306" width="12" height="12" fill="#d98a0b"/><text x="407.8" y="316" font-size="12" fill="#111">P: following the procedure or sequence</text><rect x="60" y="322" width="12" height="12" fill="#3b8c5a"/><text x="77" y="332" font-size="12" fill="#111">E: disengagement</text><rect x="192.4" y="322" width="12" height="12" fill="#8a5a9e"/><text x="209.4" y="332" font-size="12" fill="#111">O: other or unclear</text></svg></figure>
+<ul>
+<li><strong>What this shows:</strong> The kinds of observable difficulty recorded in each component.
+</li>
+<li><strong>How to read it:</strong> Compare the codes across components. U: the student's action did not match what was asked, or the student showed they did not know what to do. P: the student was out of step with the routine's order or turns. E: no task-related behavior after peers had started. O: unclear; see the observer notes. A code is interpreted only if the component has at least 4 difficulty events, the code is in more than half of them with no tie, and it appears in at least 2 sessions.
+</li>
+<li><strong>What it cannot tell you:</strong> Why a difficulty occurred, including whether wording, language, prior knowledge, memory, or the structure of the routine contributed.
+</li>
+</ul>
+<h3>Individual response</h3>
+<ul>
+<li><strong>What this component asks of students:</strong> (1) Select a response from the previously practiced book response. (2) Transcribe the selected response onto the worksheet. (3) Extend the response with additional detail while keeping its core meaning.
+</li>
+<li><strong>Coverage:</strong> initial performance was recorded in 36 of 36 opportunities (High coverage).
+</li>
+<li><strong>What was recorded:</strong> 23 of 36 (64%) opportunities were difficulty events (21 followed by help, 2 with no help recorded, 0 with support not judged): possible misunderstanding of the instruction (U) in 14, following the procedure or sequence (P) in 8, disengagement (E) in 13, other or unclear (O) in 3. Difficulty events were recorded for 9 of 9 focal students (events carrying more than one code are counted under each code present).
+</li>
+<li><strong>Possible interpretation:</strong> Possible misunderstanding of the instruction (U) was recorded in 14 of 23 difficulty events during Individual response, in 4 of 4 sessions. This may indicate that possible misunderstanding of instructions or task demands was a recurring source of difficulty in Individual response during these observations.
+</li>
+<li><strong>Check against your notes:</strong> do the observer notes place the difficulty at one of the steps listed above? (See section 8.)
+</li>
+<li>In 1 of 36 opportunities in Individual response, peer support level 3 was recorded, meaning a peer completed a substantial part on the student's behalf; the student's independent performance may not be fully reflected in the response recorded.
+</li>
+</ul>
+<h3>Synthesis</h3>
+<ul>
+<li><strong>What this component asks of students:</strong> (1) Choose one Orange answer. (2) Write the blue answer and the chosen Orange answer as sentences in the designated space on page 2.
+</li>
+<li><strong>Coverage:</strong> initial performance was recorded in 34 of 36 (94%) opportunities (High coverage).
+</li>
+<li><strong>What was recorded:</strong> 15 of 36 (42%) opportunities were difficulty events (14 followed by help, 1 with no help recorded, 0 with support not judged): possible misunderstanding of the instruction (U) in 6, following the procedure or sequence (P) in 3, disengagement (E) in 4, other or unclear (O) in 5. Difficulty events were recorded for 7 of 9 focal students (events carrying more than one code are counted under each code present).
+</li>
+<li><strong>Counts only:</strong> no single difficulty code met both the predominance (more than half of difficulty events, no tie, minimum 4 events) and recurrence (in at least 2 sessions) conditions in Synthesis.
+</li>
+</ul>
+<h3>Structured peer interaction</h3>
+<ul>
+<li><strong>What this component asks of students:</strong> (1) Present the written sentences to a partner in the assigned speaking role. (2) Respond to the partner's sentences by stating similarity or difference, using the provided sentence frames. (3) Ask two follow-up questions, one of them an Orange question, and answer the partner's questions.
+</li>
+<li><strong>Coverage:</strong> initial performance was recorded in 24 of 36 (67%) opportunities (Low coverage).
+</li>
+<li><strong>What was recorded:</strong> 16 of 36 (44%) opportunities were difficulty events (15 followed by help, 1 with no help recorded, 0 with support not judged): possible misunderstanding of the instruction (U) in 5, following the procedure or sequence (P) in 14, disengagement (E) in 0, other or unclear (O) in 1. Difficulty events were recorded for 9 of 9 focal students (events carrying more than one code are counted under each code present).
+</li>
+<li><strong>Possible interpretation:</strong> Following the procedure or sequence (P) was recorded in 14 of 16 difficulty events during Structured peer interaction, in 4 of 4 sessions. This may indicate that following the procedure, sequence, or turn structure was a recurring source of difficulty in Structured peer interaction during these observations.
+</li>
+<li><strong>Check against your notes:</strong> do the observer notes place the difficulty at one of the steps listed above? (See section 8.)
+</li>
+</ul>
+<h3>Limits (apply to every component above)</h3>
+<ul>
+<li>These records describe observable behavior. They do not establish why a difficulty occurred, including whether wording, language, prior knowledge, memory, or the structure of the routine contributed.
+</li>
+<li>Other or unclear (O) is not interpreted; see the observer notes (section 8).
+</li>
+<li>No help recorded means both support levels were 0. These records do not show whether help was needed, not noticed, or not requested. Support not judged means no help was recorded and at least one support level was NO. These records do not show whether help occurred.
+</li>
+</ul>
+<h2>3. What help happened, and from whom?</h2>
+<p class="sub"><strong>Purpose:</strong> Shows who helped and what the help was about. This is your central phenomenon, including natural peer support. <strong>Weight:</strong> High. <strong>Risk:</strong> Teacher help is easier for the teacher-observer to see than peer help, so the teacher's share can look larger than it was.</p>
+<figure><svg viewBox="0 0 680 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Support events by component" font-family="Arial, Helvetica, sans-serif"><title>Support events by component</title><text x="60" y="24" font-size="15" font-weight="bold" fill="#111">Support events by component</text><line x1="60" y1="242.0" x2="660" y2="242.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="246.0" font-size="12" text-anchor="end" fill="#333">0</text><line x1="60" y1="194.0" x2="660" y2="194.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="198.0" font-size="12" text-anchor="end" fill="#333">5</text><line x1="60" y1="146.0" x2="660" y2="146.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="150.0" font-size="12" text-anchor="end" fill="#333">10</text><line x1="60" y1="98.0" x2="660" y2="98.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="102.0" font-size="12" text-anchor="end" fill="#333">15</text><line x1="60" y1="50.0" x2="660" y2="50.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="54.0" font-size="12" text-anchor="end" fill="#333">20</text><line x1="60" y1="242" x2="660" y2="242" stroke="#333" stroke-width="1.2"/><text x="16" y="146.0" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 16 146.0)">Support events</text><rect x="122.0" y="69.2" width="35.0" height="172.8" fill="#1f5f99"/><text x="139.5" y="65.2" font-size="12" text-anchor="middle" fill="#111">18</text><rect x="160.0" y="174.8" width="35.0" height="67.2" fill="#d98a0b"/><text x="177.5" y="170.8" font-size="12" text-anchor="middle" fill="#111">7</text><text x="160.0" y="260" font-size="12" text-anchor="middle" fill="#111">Individual</text><text x="160.0" y="274" font-size="12" text-anchor="middle" fill="#111">response</text><rect x="322.0" y="146.0" width="35.0" height="96.0" fill="#1f5f99"/><text x="339.5" y="142.0" font-size="12" text-anchor="middle" fill="#111">10</text><rect x="360.0" y="184.4" width="35.0" height="57.6" fill="#d98a0b"/><text x="377.5" y="180.4" font-size="12" text-anchor="middle" fill="#111">6</text><text x="360.0" y="260" font-size="12" text-anchor="middle" fill="#111">Synthesis</text><rect x="522.0" y="117.2" width="35.0" height="124.8" fill="#1f5f99"/><text x="539.5" y="113.2" font-size="12" text-anchor="middle" fill="#111">13</text><rect x="560.0" y="194.0" width="35.0" height="48.0" fill="#d98a0b"/><text x="577.5" y="190.0" font-size="12" text-anchor="middle" fill="#111">5</text><text x="560.0" y="260" font-size="12" text-anchor="middle" fill="#111">Structured peer</text><text x="560.0" y="274" font-size="12" text-anchor="middle" fill="#111">interaction</text><rect x="60" y="306" width="12" height="12" fill="#1f5f99"/><text x="77" y="316" font-size="12" fill="#111">Teacher support events</text><rect x="230.8" y="306" width="12" height="12" fill="#d98a0b"/><text x="247.8" y="316" font-size="12" fill="#111">Peer support events</text></svg></figure>
+<ul>
+<li><strong>What this shows:</strong> Who helped, how often, and what the help was directed at.
+</li>
+<li><strong>How to read it:</strong> Teacher help and peer help are counted separately, out of the opportunities where each could be judged. A function letter records what the helper said or did, so the letters marked show which part of the routine the help was about. Compare the components.
+</li>
+<li><strong>What it cannot tell you:</strong> Whether help was needed, or whether it worked. A level of 0 means no help was seen, not that none happened after the observer moved on.
+</li>
+</ul>
+<p>A support event is a teacher support row at level 1 or 2, or a peer support row at level 1 to 3.</p>
+<ul>
+<li><strong>All components:</strong> teacher support was recorded in 41 of 91 (45%) opportunities where the teacher level could be judged, and peer support in 18 of 90 (20%) where the peer level could be judged. In 32 opportunities only the teacher helped, in 9 only a peer helped, and in 9 both did.
+<ul>
+<li>Support functions marked, by source: among 41 teacher support events, monitoring task requirements (M) in 17, procedural guidance (P) in 16, task directions (T) in 15, re-engagement (E) in 10, language/wording support (L) in 8; among 18 peer support events, task directions (T) in 8, language/wording support (L) in 8, procedural guidance (P) in 7, monitoring task requirements (M) in 6, re-engagement (E) in 3.</li>
+<li>Initial performance was already 2 in 4 of 41 teacher support events and in 2 of 18 peer support events.</li>
+</ul>
+</li>
+<li><strong>Individual response:</strong> teacher support was recorded in 18 of 36 (50%) opportunities where the teacher level could be judged, and peer support in 7 of 35 (20%) where the peer level could be judged. In 14 opportunities only the teacher helped, in 3 only a peer helped, and in 4 both did.
+<ul>
+<li>Support functions marked, by source: among 18 teacher support events, monitoring task requirements (M) in 9, task directions (T) in 9, re-engagement (E) in 6, language/wording support (L) in 5, procedural guidance (P) in 4; among 7 peer support events, language/wording support (L) in 5, task directions (T) in 4, monitoring task requirements (M) in 3, procedural guidance (P) in 3, re-engagement (E) in 2.</li>
+<li>Initial performance was already 2 in 1 of 18 teacher support events and in 0 of 7 peer support events.</li>
+</ul>
+</li>
+<li><strong>Synthesis:</strong> teacher support was recorded in 10 of 34 (29%) opportunities where the teacher level could be judged, and peer support in 6 of 32 (19%) where the peer level could be judged. In 8 opportunities only the teacher helped, in 4 only a peer helped, and in 2 both did.
+<ul>
+<li>Support functions marked, by source: among 10 teacher support events, monitoring task requirements (M) in 5, re-engagement (E) in 4, task directions (T) in 3, language/wording support (L) in 2, procedural guidance (P) in 1; among 6 peer support events, monitoring task requirements (M) in 3, language/wording support (L) in 2, task directions (T) in 2, procedural guidance (P) in 1, re-engagement (E) in 1.</li>
+<li>Initial performance was already 2 in 0 of 10 teacher support events and in 0 of 6 peer support events.</li>
+</ul>
+</li>
+<li><strong>Structured peer interaction:</strong> teacher support was recorded in 13 of 21 (62%) opportunities where the teacher level could be judged, and peer support in 5 of 23 (22%) where the peer level could be judged. In 10 opportunities only the teacher helped, in 2 only a peer helped, and in 3 both did.
+<ul>
+<li>Support functions marked, by source: among 13 teacher support events, procedural guidance (P) in 11, monitoring task requirements (M) in 3, task directions (T) in 3, language/wording support (L) in 1; among 5 peer support events, procedural guidance (P) in 3, task directions (T) in 2, language/wording support (L) in 1.</li>
+<li>Initial performance was already 2 in 3 of 13 teacher support events and in 2 of 5 peer support events.</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li>Functions are counted once for every letter marked, so a support event with three letters counts under three functions. 10 of 59 (17%) support events had three or more letters marked.
+</li>
+<li>More help was recorded in Individual response (21 of 36 opportunities) than in Synthesis (14 of 36). The steps of each component are listed in section 2.
+</li>
+</ul>
+<h2>4. What followed the help?</h2>
+<p class="sub"><strong>Purpose:</strong> Shows whether the expected action was completed after help. <strong>Weight:</strong> Medium. <strong>Risk:</strong> Riskiest to misread. Teacher and peer counts look like a contest, but the support level reflects how much help was recorded, not how much was needed.</p>
+<ul>
+<li><strong>What this shows:</strong> What the student did after help was recorded.
+</li>
+<li><strong>How to read it:</strong> A response of 2 means the expected action was completed as specified, 1 partly, and 0 not completed. Teacher rows and peer rows are different events, so these counts are not a comparison of how well each kind of help works.
+</li>
+<li><strong>What it cannot tell you:</strong> Whether the help caused the response, or how much help was needed. What followed a difficulty that had no help is not recorded in any field.
+</li>
+</ul>
+<table><thead><tr><th></th><th>Teacher support events</th><th>Peer support events</th><th>Completed (2)</th><th>Partly (1)</th><th>Not completed (0)</th><th>Could not observe (NO)</th></tr></thead><tbody>
+<tr><td>All components</td><td>41</td><td>18</td><td>teacher 24; peer 7</td><td>teacher 3; peer 5</td><td>teacher 8; peer 4</td><td>teacher 6; peer 2</td></tr>
+<tr><td>Individual response</td><td>18</td><td>7</td><td>teacher 10; peer 5</td><td>teacher 3; peer 1</td><td>teacher 2; peer 0</td><td>teacher 3; peer 1</td></tr>
+<tr><td>Synthesis</td><td>10</td><td>6</td><td>teacher 7; peer 2</td><td>teacher 0; peer 1</td><td>teacher 2; peer 2</td><td>teacher 1; peer 1</td></tr>
+<tr><td>Structured peer interaction</td><td>13</td><td>5</td><td>teacher 7; peer 0</td><td>teacher 0; peer 3</td><td>teacher 4; peer 2</td><td>teacher 2; peer 0</td></tr>
+</tbody></table>
+<ul>
+<li>Across all components, the expected action was completed in 31 of 51 (61%) support events with an observed response (8 could not be observed).
+</li>
+<li>Individual response: completed in 15 of 21 support events with an observed response (4 could not be observed).
+</li>
+<li>Synthesis: completed in 9 of 14 support events with an observed response (2 could not be observed).
+</li>
+<li>Structured peer interaction: completed in 7 of 16 support events with an observed response (2 could not be observed).
+</li>
+<li>Help was followed by partial or no completion in Individual response (6 of 21), Synthesis (5 of 14), and Structured peer interaction (9 of 16) support events with an observed response. What remained unfinished after help? Do your notes name the same step each time?
+</li>
+</ul>
+<h2>5. Did it change across sessions?</h2>
+<p class="sub"><strong>Purpose:</strong> Shows whether patterns changed from session to session. <strong>Weight:</strong> High for studying change. <strong>Risk:</strong> Needs 2 or more sessions. A change is real only when the possible ranges do not overlap, and it is not learning or fading, because the question changes.</p>
+<figure><svg viewBox="0 0 680 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Difficulty events by component and session" font-family="Arial, Helvetica, sans-serif"><title>Difficulty events by component and session</title><text x="60" y="24" font-size="15" font-weight="bold" fill="#111">Difficulty events by component and session</text><line x1="60" y1="242.0" x2="660" y2="242.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="246.0" font-size="12" text-anchor="end" fill="#333">0</text><line x1="60" y1="210.0" x2="660" y2="210.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="214.0" font-size="12" text-anchor="end" fill="#333">1</text><line x1="60" y1="178.0" x2="660" y2="178.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="182.0" font-size="12" text-anchor="end" fill="#333">2</text><line x1="60" y1="146.0" x2="660" y2="146.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="150.0" font-size="12" text-anchor="end" fill="#333">3</text><line x1="60" y1="114.0" x2="660" y2="114.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="118.0" font-size="12" text-anchor="end" fill="#333">4</text><line x1="60" y1="82.0" x2="660" y2="82.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="86.0" font-size="12" text-anchor="end" fill="#333">5</text><line x1="60" y1="50.0" x2="660" y2="50.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="54.0" font-size="12" text-anchor="end" fill="#333">6</text><line x1="60" y1="242" x2="660" y2="242" stroke="#333" stroke-width="1.2"/><text x="16" y="146.0" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 16 146.0)">Difficulty events</text><rect x="84.0" y="50.0" width="35.0" height="192.0" fill="#1f5f99"/><text x="101.5" y="46.0" font-size="12" text-anchor="middle" fill="#111">6</text><rect x="122.0" y="82.0" width="35.0" height="160.0" fill="#d98a0b"/><text x="139.5" y="78.0" font-size="12" text-anchor="middle" fill="#111">5</text><rect x="160.0" y="50.0" width="35.0" height="192.0" fill="#3b8c5a"/><text x="177.5" y="46.0" font-size="12" text-anchor="middle" fill="#111">6</text><rect x="198.0" y="50.0" width="35.0" height="192.0" fill="#8a5a9e"/><text x="215.5" y="46.0" font-size="12" text-anchor="middle" fill="#111">6</text><text x="160.0" y="260" font-size="12" text-anchor="middle" fill="#111">Individual</text><text x="160.0" y="274" font-size="12" text-anchor="middle" fill="#111">response</text><rect x="284.0" y="146.0" width="35.0" height="96.0" fill="#1f5f99"/><text x="301.5" y="142.0" font-size="12" text-anchor="middle" fill="#111">3</text><rect x="322.0" y="146.0" width="35.0" height="96.0" fill="#d98a0b"/><text x="339.5" y="142.0" font-size="12" text-anchor="middle" fill="#111">3</text><rect x="360.0" y="114.0" width="35.0" height="128.0" fill="#3b8c5a"/><text x="377.5" y="110.0" font-size="12" text-anchor="middle" fill="#111">4</text><rect x="398.0" y="82.0" width="35.0" height="160.0" fill="#8a5a9e"/><text x="415.5" y="78.0" font-size="12" text-anchor="middle" fill="#111">5</text><text x="360.0" y="260" font-size="12" text-anchor="middle" fill="#111">Synthesis</text><rect x="484.0" y="178.0" width="35.0" height="64.0" fill="#1f5f99"/><text x="501.5" y="174.0" font-size="12" text-anchor="middle" fill="#111">2</text><rect x="522.0" y="114.0" width="35.0" height="128.0" fill="#d98a0b"/><text x="539.5" y="110.0" font-size="12" text-anchor="middle" fill="#111">4</text><rect x="560.0" y="50.0" width="35.0" height="192.0" fill="#3b8c5a"/><text x="577.5" y="46.0" font-size="12" text-anchor="middle" fill="#111">6</text><rect x="598.0" y="114.0" width="35.0" height="128.0" fill="#8a5a9e"/><text x="615.5" y="110.0" font-size="12" text-anchor="middle" fill="#111">4</text><text x="560.0" y="260" font-size="12" text-anchor="middle" fill="#111">Structured peer</text><text x="560.0" y="274" font-size="12" text-anchor="middle" fill="#111">interaction</text><rect x="60" y="306" width="12" height="12" fill="#1f5f99"/><text x="77" y="316" font-size="12" fill="#111">Session 1</text><rect x="147.6" y="306" width="12" height="12" fill="#d98a0b"/><text x="164.6" y="316" font-size="12" fill="#111">Session 2</text><rect x="235.2" y="306" width="12" height="12" fill="#3b8c5a"/><text x="252.2" y="316" font-size="12" fill="#111">Session 3</text><rect x="322.79999999999995" y="306" width="12" height="12" fill="#8a5a9e"/><text x="339.79999999999995" y="316" font-size="12" fill="#111">Session 4</text></svg></figure>
+<figure><svg viewBox="0 0 680 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Support events by session (all components together)" font-family="Arial, Helvetica, sans-serif"><title>Support events by session (all components together)</title><text x="60" y="24" font-size="15" font-weight="bold" fill="#111">Support events by session (all components together)</text><line x1="60" y1="242.0" x2="660" y2="242.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="246.0" font-size="12" text-anchor="end" fill="#333">0</text><line x1="60" y1="178.0" x2="660" y2="178.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="182.0" font-size="12" text-anchor="end" fill="#333">5</text><line x1="60" y1="114.0" x2="660" y2="114.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="118.0" font-size="12" text-anchor="end" fill="#333">10</text><line x1="60" y1="50.0" x2="660" y2="50.0" stroke="#d0d0d0" stroke-width="1"/><text x="52" y="54.0" font-size="12" text-anchor="end" fill="#333">15</text><line x1="60" y1="242" x2="660" y2="242" stroke="#333" stroke-width="1.2"/><text x="16" y="146.0" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 16 146.0)">Support events</text><rect x="97.0" y="178.0" width="35.0" height="64.0" fill="#1f5f99"/><text x="114.5" y="174.0" font-size="12" text-anchor="middle" fill="#111">5</text><rect x="135.0" y="190.8" width="35.0" height="51.2" fill="#d98a0b"/><text x="152.5" y="186.8" font-size="12" text-anchor="middle" fill="#111">4</text><text x="135.0" y="260" font-size="12" text-anchor="middle" fill="#111">Session 1</text><rect x="247.0" y="165.2" width="35.0" height="76.8" fill="#1f5f99"/><text x="264.5" y="161.2" font-size="12" text-anchor="middle" fill="#111">6</text><rect x="285.0" y="178.0" width="35.0" height="64.0" fill="#d98a0b"/><text x="302.5" y="174.0" font-size="12" text-anchor="middle" fill="#111">5</text><text x="285.0" y="260" font-size="12" text-anchor="middle" fill="#111">Session 2</text><rect x="397.0" y="50.0" width="35.0" height="192.0" fill="#1f5f99"/><text x="414.5" y="46.0" font-size="12" text-anchor="middle" fill="#111">15</text><rect x="435.0" y="165.2" width="35.0" height="76.8" fill="#d98a0b"/><text x="452.5" y="161.2" font-size="12" text-anchor="middle" fill="#111">6</text><text x="435.0" y="260" font-size="12" text-anchor="middle" fill="#111">Session 3</text><rect x="547.0" y="50.0" width="35.0" height="192.0" fill="#1f5f99"/><text x="564.5" y="46.0" font-size="12" text-anchor="middle" fill="#111">15</text><rect x="585.0" y="203.6" width="35.0" height="38.4" fill="#d98a0b"/><text x="602.5" y="199.6" font-size="12" text-anchor="middle" fill="#111">3</text><text x="585.0" y="260" font-size="12" text-anchor="middle" fill="#111">Session 4</text><rect x="60" y="306" width="12" height="12" fill="#1f5f99"/><text x="77" y="316" font-size="12" fill="#111">Teacher support events</text><rect x="230.8" y="306" width="12" height="12" fill="#d98a0b"/><text x="247.8" y="316" font-size="12" fill="#111">Peer support events</text></svg></figure>
+<ul>
+<li><strong>What this shows:</strong> The same counts split by session.
+</li>
+<li><strong>How to read it:</strong> Compare across a row, from the first session to the last. The range in brackets is what the count could have been if every opportunity that could not be observed had counted. When the ranges of two sessions overlap, the data cannot show a change between them.
+</li>
+<li><strong>What it cannot tell you:</strong> Learning or fading of support. The question changes from session to session.
+</li>
+</ul>
+<ul>
+<li><strong>Reading guide.</strong> This routine repeats the same structure with new content in each session. A pattern that recurs across sessions may point to the structure of the routine or to stable features of the students, and section 6 helps tell these apart. A pattern that appears in only one session may point to that session's content or conditions. These are ways to read the counts, not findings.
+</li>
+</ul>
+<p><strong>All components together</strong></p>
+<table><thead><tr><th>Measure</th><th>Session 1</th><th>Session 2</th><th>Session 3</th><th>Session 4</th></tr></thead><tbody>
+<tr><td>Opportunities with initial performance recorded</td><td>21 of 27</td><td>22 of 27</td><td>27 of 27</td><td>24 of 27</td></tr>
+<tr><td>Opportunities with at least one NO entry</td><td>9 of 27</td><td>8 of 27</td><td>0 of 27</td><td>3 of 27</td></tr>
+<tr><td>Difficulty events</td><td>11 of 27 (possible range 11 to 17)</td><td>12 of 27 (possible range 12 to 17)</td><td>16 of 27 (none unobserved)</td><td>15 of 27 (possible range 15 to 18)</td></tr>
+<tr><td>Of the difficulty events, those with possible misunderstanding of the instruction (U)</td><td>4 of 11</td><td>9 of 12</td><td>11 of 16</td><td>1 of 15</td></tr>
+<tr><td>Of the difficulty events, those with following the procedure or sequence (P)</td><td>2 of 11</td><td>7 of 12</td><td>7 of 16</td><td>9 of 15</td></tr>
+<tr><td>Of the difficulty events, those with disengagement (E)</td><td>4 of 11</td><td>2 of 12</td><td>5 of 16</td><td>6 of 15</td></tr>
+<tr><td>Of the difficulty events, those with other or unclear (O)</td><td>4 of 11</td><td>1 of 12</td><td>1 of 16</td><td>3 of 15</td></tr>
+<tr><td>Teacher support events</td><td>5 of 27 (possible range 5 to 13)</td><td>6 of 27 (possible range 6 to 12)</td><td>15 of 27 (none unobserved)</td><td>15 of 27 (possible range 15 to 18)</td></tr>
+<tr><td>Peer support events</td><td>4 of 27 (possible range 4 to 12)</td><td>5 of 27 (possible range 5 to 12)</td><td>6 of 27 (none unobserved)</td><td>3 of 27 (possible range 3 to 6)</td></tr>
+<tr><td>Expected action completed after support (of observed responses)</td><td>5 of 6</td><td>6 of 8</td><td>8 of 21</td><td>12 of 16</td></tr>
+<tr><td>Responses that could not be observed (NO)</td><td>3</td><td>3</td><td>0</td><td>2</td></tr>
+</tbody></table>
+<p><strong>Can the change between sessions be seen?</strong></p>
+<table><thead><tr><th>Measure</th><th>Session 1 to Session 2</th><th>Session 2 to Session 3</th><th>Session 3 to Session 4</th></tr></thead><tbody>
+<tr><td>Difficulty events</td><td>Cannot tell: the ranges overlap (Session 1: 11 to 17; Session 2: 12 to 17)</td><td>Cannot tell: the ranges overlap (Session 2: 12 to 17; Session 3: 16)</td><td>Cannot tell: the ranges overlap (Session 3: 16; Session 4: 15 to 18)</td></tr>
+<tr><td>Teacher support events</td><td>Cannot tell: the ranges overlap (Session 1: 5 to 13; Session 2: 6 to 12)</td><td>Higher in Session 3, under any assumption (15 is above the most Session 2 could have had, 12)</td><td>Cannot tell: the ranges overlap (Session 3: 15; Session 4: 15 to 18)</td></tr>
+<tr><td>Peer support events</td><td>Cannot tell: the ranges overlap (Session 1: 4 to 12; Session 2: 5 to 12)</td><td>Cannot tell: the ranges overlap (Session 2: 5 to 12; Session 3: 6)</td><td>Cannot tell: the ranges overlap (Session 3: 6; Session 4: 3 to 6)</td></tr>
+</tbody></table>
+<p>A change is called higher or lower only when the possible ranges of the two sessions do not overlap. Otherwise the counts alone cannot show whether anything changed.</p>
+<ul>
+<li>Difficulty events were recorded in 11 of 27 (41%) opportunities in Session 1, 12 of 27 (44%) in Session 2, 16 of 27 (59%) in Session 3, and 15 of 27 (56%) in Session 4.
+</li>
+<li>Teacher support events were recorded in 5 of 27 (19%) opportunities in Session 1, 6 of 27 (22%) in Session 2, 15 of 27 (56%) in Session 3, and 15 of 27 (56%) in Session 4. Peer support events were recorded in 4 of 27 (15%) opportunities in Session 1, 5 of 27 (19%) in Session 2, 6 of 27 (22%) in Session 3, and 3 of 27 (11%) in Session 4.
+</li>
+<li>The expected action was completed after support in 5 of 6 support events with an observed response in Session 1, 6 of 8 in Session 2, 8 of 21 in Session 3, and 12 of 16 in Session 4.
+</li>
+</ul>
+<p><strong>Individual response</strong></p>
+<table><thead><tr><th>Measure</th><th>Session 1</th><th>Session 2</th><th>Session 3</th><th>Session 4</th></tr></thead><tbody>
+<tr><td>Opportunities with initial performance recorded</td><td>9 of 9</td><td>9 of 9</td><td>9 of 9</td><td>9 of 9</td></tr>
+<tr><td>Opportunities with at least one NO entry</td><td>0 of 9</td><td>1 of 9</td><td>0 of 9</td><td>0 of 9</td></tr>
+<tr><td>Difficulty events</td><td>6 of 9 (none unobserved)</td><td>5 of 9 (none unobserved)</td><td>6 of 9 (none unobserved)</td><td>6 of 9 (none unobserved)</td></tr>
+<tr><td>Of the difficulty events, those with possible misunderstanding of the instruction (U)</td><td>3 of 6</td><td>5 of 5</td><td>5 of 6</td><td>1 of 6</td></tr>
+<tr><td>Of the difficulty events, those with following the procedure or sequence (P)</td><td>1 of 6</td><td>2 of 5</td><td>1 of 6</td><td>4 of 6</td></tr>
+<tr><td>Of the difficulty events, those with disengagement (E)</td><td>4 of 6</td><td>2 of 5</td><td>3 of 6</td><td>4 of 6</td></tr>
+<tr><td>Of the difficulty events, those with other or unclear (O)</td><td>1 of 6</td><td>1 of 5</td><td>0 of 6</td><td>1 of 6</td></tr>
+<tr><td>Teacher support events</td><td>3 of 9 (none unobserved)</td><td>3 of 9 (none unobserved)</td><td>6 of 9 (none unobserved)</td><td>6 of 9 (none unobserved)</td></tr>
+<tr><td>Peer support events</td><td>2 of 9 (none unobserved)</td><td>2 of 9 (possible range 2 to 3)</td><td>2 of 9 (none unobserved)</td><td>1 of 9 (none unobserved)</td></tr>
+<tr><td>Expected action completed after support (of observed responses)</td><td>4 of 4</td><td>2 of 3</td><td>4 of 8</td><td>5 of 6</td></tr>
+<tr><td>Responses that could not be observed (NO)</td><td>1</td><td>2</td><td>0</td><td>1</td></tr>
+</tbody></table>
+<p><strong>Synthesis</strong></p>
+<table><thead><tr><th>Measure</th><th>Session 1</th><th>Session 2</th><th>Session 3</th><th>Session 4</th></tr></thead><tbody>
+<tr><td>Opportunities with initial performance recorded</td><td>7 of 9</td><td>9 of 9</td><td>9 of 9</td><td>9 of 9</td></tr>
+<tr><td>Opportunities with at least one NO entry</td><td>3 of 9</td><td>1 of 9</td><td>0 of 9</td><td>0 of 9</td></tr>
+<tr><td>Difficulty events</td><td>3 of 9 (possible range 3 to 5)</td><td>3 of 9 (none unobserved)</td><td>4 of 9 (none unobserved)</td><td>5 of 9 (none unobserved)</td></tr>
+<tr><td>Of the difficulty events, those with possible misunderstanding of the instruction (U)</td><td>1 of 3</td><td>2 of 3</td><td>3 of 4</td><td>0 of 5</td></tr>
+<tr><td>Of the difficulty events, those with following the procedure or sequence (P)</td><td>0 of 3</td><td>2 of 3</td><td>0 of 4</td><td>1 of 5</td></tr>
+<tr><td>Of the difficulty events, those with disengagement (E)</td><td>0 of 3</td><td>0 of 3</td><td>2 of 4</td><td>2 of 5</td></tr>
+<tr><td>Of the difficulty events, those with other or unclear (O)</td><td>2 of 3</td><td>0 of 3</td><td>1 of 4</td><td>2 of 5</td></tr>
+<tr><td>Teacher support events</td><td>1 of 9 (possible range 1 to 3)</td><td>1 of 9 (none unobserved)</td><td>3 of 9 (none unobserved)</td><td>5 of 9 (none unobserved)</td></tr>
+<tr><td>Peer support events</td><td>1 of 9 (possible range 1 to 4)</td><td>2 of 9 (possible range 2 to 3)</td><td>2 of 9 (none unobserved)</td><td>1 of 9 (none unobserved)</td></tr>
+<tr><td>Expected action completed after support (of observed responses)</td><td>1 of 1</td><td>3 of 3</td><td>1 of 5</td><td>4 of 5</td></tr>
+<tr><td>Responses that could not be observed (NO)</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+</tbody></table>
+<p><strong>Structured peer interaction</strong></p>
+<table><thead><tr><th>Measure</th><th>Session 1</th><th>Session 2</th><th>Session 3</th><th>Session 4</th></tr></thead><tbody>
+<tr><td>Opportunities with initial performance recorded</td><td>5 of 9</td><td>4 of 9</td><td>9 of 9</td><td>6 of 9</td></tr>
+<tr><td>Opportunities with at least one NO entry</td><td>6 of 9</td><td>6 of 9</td><td>0 of 9</td><td>3 of 9</td></tr>
+<tr><td>Difficulty events</td><td>2 of 9 (possible range 2 to 6)</td><td>4 of 9 (possible range 4 to 9)</td><td>6 of 9 (none unobserved)</td><td>4 of 9 (possible range 4 to 7)</td></tr>
+<tr><td>Of the difficulty events, those with possible misunderstanding of the instruction (U)</td><td>0 of 2</td><td>2 of 4</td><td>3 of 6</td><td>0 of 4</td></tr>
+<tr><td>Of the difficulty events, those with following the procedure or sequence (P)</td><td>1 of 2</td><td>3 of 4</td><td>6 of 6</td><td>4 of 4</td></tr>
+<tr><td>Of the difficulty events, those with other or unclear (O)</td><td>1 of 2</td><td>0 of 4</td><td>0 of 6</td><td>0 of 4</td></tr>
+<tr><td>Teacher support events</td><td>1 of 9 (possible range 1 to 7)</td><td>2 of 9 (possible range 2 to 8)</td><td>6 of 9 (none unobserved)</td><td>4 of 9 (possible range 4 to 7)</td></tr>
+<tr><td>Peer support events</td><td>1 of 9 (possible range 1 to 6)</td><td>1 of 9 (possible range 1 to 6)</td><td>2 of 9 (none unobserved)</td><td>1 of 9 (possible range 1 to 4)</td></tr>
+<tr><td>Expected action completed after support (of observed responses)</td><td>0 of 1</td><td>1 of 2</td><td>3 of 8</td><td>3 of 5</td></tr>
+<tr><td>Responses that could not be observed (NO)</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+</tbody></table>
+<h2>6. Is it a few students or many?</h2>
+<p class="sub"><strong>Purpose:</strong> Shows whether to look at the routine or at particular students or pairings. <strong>Weight:</strong> High. <strong>Risk:</strong> Counts only. A few students can carry most of the events, and no student codes are shown.</p>
+<ul>
+<li><strong>What this shows:</strong> Whether the difficulty events came from many students or a few.
+</li>
+<li><strong>How to read it:</strong> Counts only, with no student codes. If a few students account for more than half of the events, the pattern may belong to those students or their pairings as much as to the routine. For example (not your data): if 2 of 10 students accounted for 30 of 40 events, the difficulty may be about those two students, or about who works with whom, more than about the routine itself.
+</li>
+<li><strong>What it cannot tell you:</strong> Who the students are, or why.
+</li>
+</ul>
+<ul>
+<li>Difficulty events were recorded for 9 of 9 focal students. The 3 focal students with the most difficulty events (one third of 9, rounded up) accounted for 23 of 54 (43%) difficulty events.
+</li>
+<li>The 3 focal students with the most support events (teacher and peer together) accounted for 26 of 59 (44%) support events.
+</li>
+</ul>
+<h2>7. Questions to consider</h2>
+<p class="sub"><strong>Purpose:</strong> Gathers the most important questions in one place so you do not have to search for them. <strong>Weight:</strong> High. <strong>Risk:</strong> These are prompts, not findings, and they depend on what the fixed rules flagged.</p>
+<p>These are the most important questions raised by this report, gathered in one place so you do not have to look through every section. They are for you to think about when you read the data. They do not ask you to change how you run QOD.</p>
+<ul>
+<li><strong>1. Most frequent recurring difficulty.</strong> In Individual response, 14 of 23 (61%) difficulty events were coded U (possible misunderstanding of the instruction), and U appeared in 4 of 4 sessions.
+<ul>
+<li><strong>Question:</strong> Do your notes on these events say which step of Individual response the student struggled with? The steps are: (1) Select a response from the previously practiced book response. (2) Transcribe the selected response onto the worksheet. (3) Extend the response with additional detail while keeping its core meaning.</li>
+<li><strong>Your notes on these events (13), as recorded:</strong></li>
+<li>S05 (Session 1): Delay performance. No work produced.</li>
+<li>S09 (Session 1): Didn't proceed to page 2.</li>
+<li>S03 (Session 2): Misunderstanding sentence’s grammar.</li>
+<li>S04 (Session 2): Misunderstood which of the two blue sentence clauses is where to write the book answer they wrote before and the new one that involves the word bank.</li>
+<li>S05 (Session 2): She wrote her friend’s name.</li>
+<li>S06 (Session 2): She completed it by looking at a peer’s paper.</li>
+<li>S07 (Session 2): No production. Unable to copy previously-written book-response onto the designated writing space instructed to copy to on the QOD worksheet.</li>
+<li>S01 (Session 3): Wrote question in the blue sentence writing area.</li>
+<li>S02 (Session 3): Misunderstood content</li>
+<li>S03 (Session 3): Misunderstood content of what "where" means.</li>
+<li>S05 (Session 3): Delay in response.</li>
+<li>S07 (Session 3): Delayed start. Turned around. After assist, he said thanks to me.</li>
+<li>S08 (Session 4): Wrote blue answer then scratched it out, wasting time, incomplete for awhile. Bad mood today.</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li><strong>2. Another recurring difficulty.</strong> In Structured peer interaction, 14 of 16 difficulty events were coded P (following the procedure or sequence), and P appeared in 4 of 4 sessions.
+<ul>
+<li><strong>Question:</strong> Do your notes on these events say which step of Structured peer interaction the student struggled with? The steps are: (1) Present the written sentences to a partner in the assigned speaking role. (2) Respond to the partner's sentences by stating similarity or difference, using the provided sentence frames. (3) Ask two follow-up questions, one of them an Orange question, and answer the partner's questions.</li>
+<li><strong>Your notes on these events (7), as recorded:</strong></li>
+<li>S05 (Session 2): Peer assist point to order-hint. "Still had questions with peer".</li>
+<li>S01 (Session 3): Wrong order role. Read question first instead of sharing sentence first.</li>
+<li>S05 (Session 3): Doesn't read simple directions on the QOD paper. She's very dependent. Doesn't respond to hints.</li>
+<li>S06 (Session 3): Slow to respond. Overwhelmed. Doesn't respond to finger-pointed hints.</li>
+<li>S01 (Session 4): High struggle. The procedure order was explained and practiced once, and she didn’t demonstrate adjustment to the correct procedure by the second observation.</li>
+<li>S02 (Session 4): Initially wrong order by asking first when they should say their answer first. He did excellent with support, asking two corner questions without prompting him.</li>
+<li>S08 (Session 4): Cheered up, helping others' procedural order.</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li><strong>3. After help.</strong> Help was followed by partial or no completion in Individual response (6 of 21), Synthesis (5 of 14), and Structured peer interaction (9 of 16) support events with an observed response.
+<ul>
+<li><strong>Question:</strong> What remained unfinished after help? Do your notes name the same step each time?</li>
+</ul>
+</li>
+</ul>
+<p><em>How these were chosen:</em> a fixed order, at most three. First the recurring difficulty with the most events. Then a concentration in a few students, if there is one. Any empty place is filled by the next recurring difficulty, then by what remained unfinished after help.</p>
+<h2>8. Observer notes</h2>
+<p class="sub"><strong>Purpose:</strong> Shows the observer's own words, for context the codes cannot hold. <strong>Weight:</strong> High. <strong>Risk:</strong> Notes are not coded or analyzed here, and they may include the observer's own reading.</p>
+<ul>
+<li><strong>What this shows:</strong> The observer's notes, as written.
+</li>
+<li><strong>How to read it:</strong> Notes on difficulty events come first. Notes on opportunities with no difficulty coded follow; these often describe pace, strengths, or helping others. Notes may include the observer's own reading.
+</li>
+<li><strong>What it cannot tell you:</strong> Nothing here is coded or analyzed. The notes are for the reader to review.
+</li>
+</ul>
+<h3>Notes on difficulty events</h3>
+<p><strong>Individual response</strong></p>
+<ul>
+<li>S02 (Session 1; difficulty codes: P): Took a long time to complete. Last to finish.
+</li>
+<li>S05 (Session 1; difficulty codes: E,U): Delay performance. No work produced.
+</li>
+<li>S06 (Session 1; difficulty codes: E,O): Not understanding content meaning. Writing incomplete sentences.
+</li>
+<li>S07 (Session 1; difficulty codes: E): Not sufficient detail.
+</li>
+<li>S09 (Session 1; difficulty codes: U): Didn't proceed to page 2.
+</li>
+<li>S03 (Session 2; difficulty codes: U): Misunderstanding sentence’s grammar.
+</li>
+<li>S04 (Session 2; difficulty codes: U): Misunderstood which of the two blue sentence clauses is where to write the book answer they wrote before and the new one that involves the word bank.
+</li>
+<li>S05 (Session 2; difficulty codes: O,U): She wrote her friend’s name.
+</li>
+<li>S06 (Session 2; difficulty codes: E,P,U): She completed it by looking at a peer’s paper.
+</li>
+<li>S07 (Session 2; difficulty codes: E,P,U): No production. Unable to copy previously-written book-response onto the designated writing space instructed to copy to on the QOD worksheet.
+</li>
+<li>S01 (Session 3; difficulty codes: U): Wrote question in the blue sentence writing area.
+</li>
+<li>S02 (Session 3; difficulty codes: U): Misunderstood content
+</li>
+<li>S03 (Session 3; difficulty codes: U): Misunderstood content of what "where" means.
+</li>
+<li>S05 (Session 3; difficulty codes: E,P,U): Delay in response.
+</li>
+<li>S06 (Session 3; difficulty codes: E): Takes a long time. Incomplete work.
+</li>
+<li>S07 (Session 3; difficulty codes: E,U): Delayed start. Turned around. After assist, he said thanks to me.
+</li>
+<li>S01 (Session 4; difficulty codes: E): Delayed, but completed it alone. As a comprehension strategy, she read the orange questions aloud to her peers. A peer showed S01 her orange answers and S01 copied some material but grasped what kind of material is expected.
+</li>
+<li>S02 (Session 4; difficulty codes: E,P): Delayed response due to being off-task, followed by asking how to do it.
+</li>
+<li>S04 (Session 4; difficulty codes: E): Sitting with certain peers cause slight delay of engagement.
+</li>
+<li>S08 (Session 4; difficulty codes: O,P,U): Wrote blue answer then scratched it out, wasting time, incomplete for awhile. Bad mood today.
+</li>
+<li>S09 (Session 4; difficulty codes: E,P): Delay after support by pointing to the next step, but eventually completed it. Filled out page 1, accidently skipping first empty space.
+</li>
+</ul>
+<p><strong>Synthesis</strong></p>
+<ul>
+<li>S05 (Session 1; difficulty codes: O): She is thinking about what to write for very long time. Processing. Quiet
+</li>
+<li>S06 (Session 1; difficulty codes: O): Didn't proceed to page 2
+</li>
+<li>S08 (Session 1; difficulty codes: U): Confused with instructions.
+</li>
+<li>S06 (Session 2; difficulty codes: P,U): Looking at a partner’s paper.
+</li>
+<li>S07 (Session 2; difficulty codes: P): No production until peer-interaction through another peer’s assistance.
+</li>
+<li>S05 (Session 3; difficulty codes: O,U): Two peers helped her
+</li>
+<li>S06 (Session 3; difficulty codes: E): Incomplete; roll-over from individual response.
+</li>
+<li>S07 (Session 3; difficulty codes: E,U): Slow, but finished quickly at the end as we transitioned to Peer-interaction.
+</li>
+<li>S01 (Session 4; difficulty codes: O): Delayed. I explained all the steps and how to find her answers.
+</li>
+<li>S02 (Session 4; difficulty codes: P): Wrong order: blue says blue answer, not asks the question.
+</li>
+<li>S08 (Session 4; difficulty codes: O): Refused to write more than minimal or one-word answers. Bad mood. Delayed start and progress.
+</li>
+</ul>
+<p><strong>Structured peer interaction</strong></p>
+<ul>
+<li>S05 (Session 1; difficulty codes: O): She just kind of froze. She went back to her sitting desk and rewrote her answers.
+</li>
+<li>S05 (Session 2; difficulty codes: P): Peer assist point to order-hint. "Still had questions with peer".
+</li>
+<li>S01 (Session 3; difficulty codes: P,U): Wrong order role. Read question first instead of sharing sentence first.
+</li>
+<li>S05 (Session 3; difficulty codes: P,U): Doesn't read simple directions on the QOD paper. She's very dependent. Doesn't respond to hints.
+</li>
+<li>S06 (Session 3; difficulty codes: P,U): Slow to respond. Overwhelmed. Doesn't respond to finger-pointed hints.
+</li>
+<li>S01 (Session 4; difficulty codes: P): High struggle. The procedure order was explained and practiced once, and she didn’t demonstrate adjustment to the correct procedure by the second observation.
+</li>
+<li>S02 (Session 4; difficulty codes: P): Initially wrong order by asking first when they should say their answer first. He did excellent with support, asking two corner questions without prompting him.
+</li>
+<li>S08 (Session 4; difficulty codes: P): Cheered up, helping others' procedural order.
+</li>
+</ul>
+<h3>Notes on opportunities with no difficulty coded</h3>
+<p><strong>Individual response</strong></p>
+<ul>
+<li>S01 (Session 1; difficulty codes: none): Leadership: support and guiding others.
+</li>
+<li>S08 (Session 2; difficulty codes: none): Slow production.
+</li>
+<li>S04 (Session 3; difficulty codes: none): Quiet
+</li>
+<li>S08 (Session 3; difficulty codes: none): A little slow, steady paced.
+</li>
+<li>S09 (Session 3; difficulty codes: none): Takes time to read and understand the parameters, then completes it.
+</li>
+<li>S03 (Session 4; difficulty codes: none): Quickly finished within minutes.
+</li>
+</ul>
+<p><strong>Synthesis</strong></p>
+<ul>
+<li>S03 (Session 1; difficulty codes: none): Independent
+</li>
+<li>S08 (Session 3; difficulty codes: none): Steady paced.
+</li>
+<li>S03 (Session 4; difficulty codes: none): Quickly finished a minute.
+</li>
+<li>S04 (Session 4; difficulty codes: none): Quickly done.
+</li>
+</ul>
+<p><strong>Structured peer interaction</strong></p>
+<ul>
+<li>S04 (Session 1; difficulty codes: none): Issue with rotation: Students not rotating to him because no one wants to be at his station.
+</li>
+<li>S08 (Session 3; difficulty codes: none): Leadership: tutoring and helping others.
+</li>
+<li>S03 (Session 4; difficulty codes: none): Well done.
+</li>
+<li>S09 (Session 4; difficulty codes: none): Guided other students' procedures.
+</li>
+</ul>
+<hr>
+<p><strong>Footer:</strong> This report presents descriptive observations from a small focal sample. Observations were recorded live by the teacher-researcher, as the only observer, and were not independently checked for inter-rater agreement. Recorded events do not necessarily represent different students. Performance, support, and response ratings are reported as separate ordinal categories and are not combined into averages or composite scores. Thresholds are reporting conventions, not statistical tests. Observed patterns do not establish the causes of student actions or difficulties.</p></body></html>
