@@ -2,6 +2,8 @@
 
 This holds the QOD kit: how to record classroom observations in Airtable, turn them into results, and write about them.
 
+**Browse it as a website:** [Main Menu](https://vernonmui.github.io/claude-workspace/). Every guide, result, and draft opens with one click, and each results page has Previous, Main Menu, and Next buttons.
+
 **Follow the folders in number order:**
 
 1. **0-Start-Here:** read the step-by-step guide and the file map first.

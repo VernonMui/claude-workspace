@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Main Menu · QOD Workspace</title>
+<link rel="stylesheet" href="site-files/site.css">
+<script src="site-files/site-config.js"></script>
+<script src="site-files/nav.js" data-page="self"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <h1>QOD Workspace</h1>
+    <p>Everything for recording classroom observations in Airtable, turning them into results, and writing about them. Click any file to open it.</p>
+    <div class="tools">
+      <input id="filter" type="search" placeholder="Find a file by name or description…" aria-label="Find a file">
+      <a class="welcome" href="site-files/read.html?file=README.md">Welcome page</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <ol class="steps" aria-label="The workflow">
+    <li><a href="#0-Start-Here">0 · Start here</a></li><li class="sep">→</li>
+    <li><a href="#1-Enter-Data-in-Airtable">1 · Enter data in Airtable</a></li><li class="sep">→</li>
+    <li><a href="#2-Export-Data-and-Run">2 · Export data and run</a></li><li class="sep">→</li>
+    <li><a href="#3-Results">3 · Read the results</a></li>
+  </ol>
+  <div class="grid" id="grid"><p class="empty">Loading the file list…</p></div>
+  <footer class="site" id="foot"></footer>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var Q = window.QODNAV, grid = document.getElementById("grid");
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function row(path, num) {
+    var li = el("li"), a = el("a");
+    a.href = Q.linkFor(path);
+    a.appendChild(el("span", "num", num ? String(num) : ""));
+    var name = Q.prettyName(path);
+    if (/\.md$/i.test(path) && /QOD_Teacher_Report/i.test(path)) name += " (text version)";
+    a.appendChild(el("span", "name", name));
+    var meta = el("span", "meta");
+    var v = Q.version(path); if (v) meta.appendChild(el("span", "tag", v));
+    meta.appendChild(el("span", /\.md$/i.test(path) ? "tag md" : "tag", /\.md$/i.test(path) ? "Guide text" : "Web page"));
+    a.appendChild(meta);
+    var note = Q.noteFor(path);
+    if (note) a.appendChild(el("span", "note", note));
+    li.setAttribute("data-search", (name + " " + path + " " + note).toLowerCase());
+    li.appendChild(a);
+    return li;
+  }
+
+  function render(org) {
+    grid.innerHTML = "";
+    org.folders.forEach(function (g) {
+      var f = g.folder, card = el("section", "card");
+      card.id = f.dir;
+      if (g.packages.length) card.className += " wide";
+      var h = el("h2");
+      var b = el("span", f.step ? "badge" : "badge ref", f.step || "•");
+      h.appendChild(b); h.appendChild(document.createTextNode(f.title));
+      card.appendChild(h);
+      if (f.blurb) card.appendChild(el("p", "blurb", f.blurb));
+
+      if (g.items.length) {
+        var ul = el("ul", "files");
+        var sub = "";
+        g.items.forEach(function (p) {
+          // In Thesis, show the chapter subfolder as a small heading.
+          var parts = p.split("/");
+          if (parts.length > 2) {
+            var s = parts.slice(1, -1).join(" / ");
+            if (s !== sub) { sub = s; card.appendChild(ul); ul = el("ul", "files"); card.appendChild(el("h3", null, s)); }
+          }
+          ul.appendChild(row(p));
+        });
+        card.appendChild(ul);
+      }
+      g.packages.forEach(function (pk) {
+        var m = /QOD_Output_Package_(v\d+)_(.*)$/.exec(pk.name);
+        card.appendChild(el("h3", null, m ? "Results " + m[1] + " from the data file " + m[2] + ".csv, in the recommended reading order"
+                                          : pk.name));
+        var ul = el("ul", "files"), n = 0;
+        pk.items.forEach(function (p) {
+          var copy = /QOD_Teacher_Report/i.test(p) && /\.md$/i.test(p);
+          if (!copy) n++;
+          ul.appendChild(row(p, copy ? "" : n));
+        });
+        card.appendChild(ul);
+      });
+      if (!g.items.length && !g.packages.length) card.appendChild(el("p", "empty", "No pages in this folder yet."));
+      grid.appendChild(card);
+    });
+    if (location.hash) { var t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView(); }
+    applyFilter();
+  }
+
+  var input = document.getElementById("filter");
+  function applyFilter() {
+    var q = input.value.trim().toLowerCase();
+    Array.prototype.forEach.call(grid.querySelectorAll("li[data-search]"), function (li) {
+      li.classList.toggle("hidden", !!q && li.getAttribute("data-search").indexOf(q) < 0);
+    });
+    Array.prototype.forEach.call(grid.querySelectorAll(".card"), function (c) {
+      var any = c.querySelector("li[data-search]:not(.hidden)");
+      c.classList.toggle("hidden", !!q && !any);
+    });
+  }
+  input.addEventListener("input", applyFilter);
+
+  Q.getFiles().then(function (files) {
+    render(Q.organize(files));
+    var n = files.length;
+    document.getElementById("foot").textContent = n + " pages. New files you upload appear here by themselves.";
+  });
+})();
+</script>
+</body>
+</html>

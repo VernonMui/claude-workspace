@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Reading… · QOD Workspace</title>
+<link rel="stylesheet" href="site.css">
+<script src="site-config.js"></script>
+<script src="marked.min.js"></script>
+<script src="nav.js" data-page="self"></script>
+</head>
+<body>
+<div class="wrap" id="page">
+  <p class="crumbs" id="crumbs"><a href="../index.html">Main Menu</a></p>
+  <article class="paper" id="doc"><p>Loading…</p></article>
+  <p class="rawlink" id="raw"></p>
+</div>
+<script>
+(function () {
+  "use strict";
+  var Q = window.QODNAV, S = window.SITE;
+  var page = document.getElementById("page"), doc = document.getElementById("doc");
+  var file = new URLSearchParams(location.search).get("file") || "";
+
+  function fail(msg) {
+    doc.innerHTML = "";
+    var d = document.createElement("div"); d.className = "msg"; d.textContent = msg;
+    doc.appendChild(d);
+    document.title = "Page not found · QOD Workspace";
+  }
+
+  // Only .md files inside this site.
+  if (!/\.md$/i.test(file) || /(^|\/)\.\.(\/|$)/.test(file) || /^[\/\\]|:/.test(file)) {
+    fail("This page shows guides and notes from the Main Menu. Go back to the Main Menu and pick a file.");
+    return;
+  }
+
+  var enc = file.split("/").map(encodeURIComponent).join("/");
+  var fileUrl = Q.ROOT + enc;
+
+  // Breadcrumb: Main Menu › Folder › File
+  var crumbs = document.getElementById("crumbs");
+  var parts = file.split("/");
+  if (parts.length > 1) {
+    var folder = (S.folders.filter(function (f) { return f.dir === parts[0]; })[0] || { title: parts[0] });
+    crumbs.appendChild(document.createTextNode(" › "));
+    var fa = document.createElement("a"); fa.href = Q.menuLink + "#" + encodeURIComponent(parts[0]);
+    fa.textContent = folder.title; crumbs.appendChild(fa);
+  }
+  crumbs.appendChild(document.createTextNode(" › " + Q.prettyName(file)));
+
+  var raw = document.getElementById("raw");
+  raw.innerHTML = 'Plain-text version: <a href="' + fileUrl + '">' + parts[parts.length - 1].replace(/</g, "&lt;") + "</a>";
+
+  fetch(fileUrl).then(function (r) {
+    if (!r.ok) throw new Error(r.status);
+    return r.text();
+  }).then(function (text) {
+    doc.innerHTML = marked.parse(text, { gfm: true });
+    Q.fixLinks(doc, fileUrl);                       // links inside the page work, and .md links open here
+    Array.prototype.forEach.call(doc.querySelectorAll("img[src]"), function (img) {
+      img.src = new URL(img.getAttribute("src"), fileUrl).href;
+    });
+    var h1 = doc.querySelector("h1");
+    document.title = (h1 ? h1.textContent : Q.prettyName(file)) + " · QOD Workspace";
+    if (location.hash) { var t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView(); }
+  }).catch(function () {
+    fail("This file could not be opened. It may have been moved or renamed. Go back to the Main Menu to see the current list.");
+  });
+
+  // Previous / Next: the results reading order inside a results package, otherwise the Main Menu order.
+  var order = Q.packageOrder(file);
+  if (order) { Q.addBars(page, order, file); }
+  else {
+    Q.getFiles().then(function (files) {
+      var list = Q.flatOrder(Q.organize(files));
+      if (list.indexOf(file) < 0) list = [file];
+      Q.addBars(page, list, file);
+    });
+  }
+})();
+</script>
+</body>
+</html>

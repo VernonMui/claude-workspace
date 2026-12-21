@@ -15,6 +15,12 @@ file name, so packages made from different exports never overwrite each other:
     3_Backend_and_Checks/    Data Sheet (has student codes), Data Checks (good to have, to verify)
 The script version is in every file name.
 
+Website navigation (added 2026-12-21): every .html page gets a small line that loads the site's
+navigation bar (Previous / Main Menu / Next) from the site-files folder at the top of the workspace,
+and the file names on the Start Here page are links. Keep the package one folder below the top of
+the workspace (in 2-Export-Data-and-Run or 3-Results) so the bar can find it. Opened on its own,
+each page still works; it just shows no bar.
+
 Settings you may change are in the block below: which sections to print, the coverage thresholds,
 when percentages are shown, how many sessions the routine was practiced before recording, and the steps of each component.
 The same data always produce the same text. Nothing is averaged.
@@ -2359,6 +2365,47 @@ def selected_sections():
     return sorted(chosen & set(SECTION_INFO))
 
 
+# ----------------------------------------------------------------------
+# WEBSITE NAVIGATION (links on the Start Here page, and the Previous / Main Menu / Next bar)
+# ----------------------------------------------------------------------
+SITE_NAV_SCRIPT = "site-files/nav.js"   # in the top folder of the workspace
+
+
+def add_site_navigation(pkg: Path) -> None:
+    """Make file names on the Start Here page clickable, and load the site's navigation bar on every page."""
+    start = pkg / START_HERE_NAME
+    page = start.read_text(encoding="utf-8")
+
+    def link_code(m):
+        path, extra = m.group(1), m.group(2) or ""
+        out = f'<a href="{path}"><code>{path}</code></a>'
+        if extra:   # "(and .md)": link the text version too
+            md_path = path[: -len(".html")] + ".md"
+            out += f' (and <a href="{md_path}"><code>.md</code></a>)'
+        return out
+    page = re.sub(r"<code>((?:%s|%s|%s)/[^<\s]+\.(?:html|md))( \(and \.md\))?</code>"
+                  % (RESULTS_DIR, GUIDES_DIR, BACKEND_DIR), link_code, page)
+
+    # The names in "Read in this order" link to their files too.
+    for name, rel in [("QOD_Data_Checks", f"{BACKEND_DIR}/{CHECKS_NAME}"),
+                      ("QOD_OnePage_Class_Sheet", f"{RESULTS_DIR}/{ONEPAGE_NAME}"),
+                      ("QOD_Teacher_Report", f"{RESULTS_DIR}/{HTML_NAME}"),
+                      ("QOD_Question_Explorer", f"{RESULTS_DIR}/{EXPLORER_NAME}"),
+                      ("QOD_Analysis_Guide", f"{GUIDES_DIR}/{ANALYSIS_GUIDE_NAME}"),
+                      ("QOD_Classroom_Use_Guide", f"{GUIDES_DIR}/{CLASSROOM_GUIDE_NAME}"),
+                      ("QOD_Data_Sheet", f"{BACKEND_DIR}/{DATASHEET_NAME}")]:
+        page = page.replace(f"<strong>{name}</strong>", f'<strong><a href="{rel}">{name}</a></strong>', 1)
+    start.write_text(page, encoding="utf-8")
+
+    for f in sorted(pkg.rglob("*.html")):
+        depth = len(f.relative_to(pkg).parts)          # 1 for Start Here, 2 for pages in a group folder
+        src = "../" * (depth + 1) + SITE_NAV_SCRIPT
+        text = f.read_text(encoding="utf-8")
+        if SITE_NAV_SCRIPT not in text:
+            text = text.replace("</head>", f'<script src="{src}" defer></script></head>', 1)
+            f.write_text(text, encoding="utf-8")
+
+
 def generate_report(csv_path: Path, out_dir: Path) -> None:
     opps, excluded, _cols = read_opportunities(csv_path)
     if not opps:
@@ -2456,6 +2503,7 @@ def generate_report(csv_path: Path, out_dir: Path) -> None:
         (pkg / START_HERE_NAME).write_text(md_to_html(
             build_start_here(csv_path.name, all_s["n"], len(sessions), n_students, files), "QOD Output Package: start here"),
             encoding="utf-8")
+        add_site_navigation(pkg)
 
     flags = run_data_checks(opps)
     write_checks(flags, coverage_gaps(comp_sess_s, comps, sessions), d_back / CHECKS_NAME)
