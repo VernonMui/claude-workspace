@@ -62,8 +62,8 @@
     Array.prototype.forEach.call(doc.querySelectorAll("img[src]"), function (img) {
       img.src = new URL(img.getAttribute("src"), fileUrl).href;
     });
-    var h1 = doc.querySelector("h1");
-    document.title = (h1 ? h1.textContent : Q.prettyName(file)) + " · QOD Workspace";
+    var h1s = doc.querySelectorAll("h1");           // one main heading names the page; several are parts, so use the file name
+    document.title = (h1s.length === 1 ? h1s[0].textContent : Q.prettyName(file)) + " · QOD Workspace";
     if (location.hash) { var t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView(); }
   }).catch(function () {
     fail("This file could not be opened. It may have been moved or renamed. Go back to the Main Menu to see the current list.");
