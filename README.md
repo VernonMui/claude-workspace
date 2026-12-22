@@ -1,4 +1,4 @@
-# claude-workspace
+# qod-kit
 
 This holds the QOD kit: how to record classroom observations in Airtable, turn them into results, and write about them.
 
