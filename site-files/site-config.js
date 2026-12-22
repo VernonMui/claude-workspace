@@ -28,6 +28,7 @@ window.SITE = {
   order: {
     "0-Start-Here": ["QOD_Step_By_Step", "README_QOD_File_Map"],
     "1-Enter-Data-in-Airtable": ["qod_airtable_build_guide", "qod_report_design_spec"],
+    "2-Export-Data-and-Run": ["QOD_S4_Airtable", "generate_qod_report", "QOD_Entry_Change_Log"],
     "Project-Knowledge": ["qod_working_reference_guide", "QOD_Project_Instructions", "Literature Review",
                           "qod_report_questions_scenarios", "qod_paper_reporting_process"],
     "Thesis": ["Results/", "Analysis/", "Discussion/"]
@@ -48,6 +49,8 @@ window.SITE = {
 
   notes: {
     "README": "The welcome page for this workspace.",
+    "QOD_S4_Airtable": "Your latest Airtable export, the data the results are made from. Opens on GitHub.",
+    "generate_qod_report": "The program that makes the results from the data file. Opens on GitHub.",
     "QOD_Step_By_Step": "A beginner walk-through from entering data to getting results.",
     "README_QOD_File_Map": "A map of every file, plus the log of decisions made along the way.",
     "qod_airtable_build_guide": "How to build the Airtable table so its export works with the results program.",
@@ -79,6 +82,8 @@ window.SITE = {
     "1-Enter-Data-in-Airtable/qod_airtable_build_guide_v8.md",
     "1-Enter-Data-in-Airtable/qod_report_design_spec_v15.md",
     "2-Export-Data-and-Run/QOD_Entry_Change_Log_v1.md",
+    "2-Export-Data-and-Run/QOD_S4_Airtable.csv",
+    "2-Export-Data-and-Run/generate_qod_report_v9.py",
     "3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/00_START_HERE_v9.html",
     "3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_OnePage_Class_Sheet_v9.html",
     "3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_Question_Explorer_v9.html",

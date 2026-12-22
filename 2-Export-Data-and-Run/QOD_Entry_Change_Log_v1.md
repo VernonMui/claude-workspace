@@ -1,6 +1,6 @@
 # QOD Entry Change Log (v1)
 
-**Purpose:** records every Airtable entry that was changed between the first Session 4 export and the corrected export now in `QOD_S4_Airtable.csv`, so a write-up can say how many entries were corrected and why.
+**Purpose:** records every Airtable entry that was changed between the first Session 4 export and the corrected export now in [`QOD_S4_Airtable.csv`](https://github.com/VernonMui/claude-workspace/blob/main/2-Export-Data-and-Run/QOD_S4_Airtable.csv), so a write-up can say how many entries were corrected and why.
 
 **How it helps:** the counts in the report depend on these entries. Each change shows the old value, the new value, and the rule that required it.
 

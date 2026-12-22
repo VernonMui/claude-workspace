@@ -20,6 +20,10 @@
 
   Q.linkFor = function (path) {
     if (ext(path) === ".md") return ROOT + "site-files/read.html?file=" + encodeURIComponent(path);
+    if (/\.(csv|py)$/i.test(path)) {            // GitHub shows these on screen; a direct link would only download them
+      var S = window.SITE;
+      return "https://github.com/" + S.owner + "/" + S.repo + "/blob/" + S.branch + "/" + encPath(path);
+    }
     return ROOT + encPath(path);
   };
   Q.menuLink = ROOT + "index.html";
@@ -28,6 +32,7 @@
     var s = stem(path);
     if (/^00_START_HERE/i.test(s)) return "Start Here (results front page)";
     if (path === "README.md") return "Welcome page";
+    if (/\.(csv|py)$/i.test(path)) return base(path);
     return s.replace(/_v\d+$/i, "").replace(/_/g, " ").replace(/\bqod\b/gi, "QOD")
             .replace(/^./, function (c) { return c.toUpperCase(); });
   };
@@ -58,7 +63,7 @@
 
   /* ---------- the file list (asks GitHub, falls back to the saved list) ---------- */
   Q.getFiles = function () {
-    var S = window.SITE, key = "qod-files-" + S.branch;
+    var S = window.SITE, key = "qod-files-all-" + S.branch;
     try {
       var cached = JSON.parse(sessionStorage.getItem(key) || "null");
       if (cached && Date.now() - cached.t < 10 * 60 * 1000) return Promise.resolve(cached.files);
@@ -69,7 +74,7 @@
       return r.json();
     }).then(function (j) {
       var files = j.tree.filter(function (t) {
-        return t.type === "blob" && /\.(md|html)$/i.test(t.path) &&
+        return t.type === "blob" && /\.(md|html|csv|py)$/i.test(t.path) &&
                t.path.indexOf("site-files/") !== 0 && t.path !== "index.html";
       }).map(function (t) { return t.path; });
       try { sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), files: files })); } catch (e) { /* ignore */ }
@@ -138,7 +143,7 @@
       all = all.concat(g.items);
       g.packages.forEach(function (p) { all = all.concat(p.items); });
     });
-    return all;
+    return all.filter(function (p) { return !/\.(csv|py)$/i.test(p); });   // Previous / Next stays on pages
   };
 
   /* ---------- the navigation bar ---------- */

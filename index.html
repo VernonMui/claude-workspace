@@ -53,7 +53,8 @@
     a.appendChild(el("span", "name", name));
     var meta = el("span", "meta");
     var v = Q.version(path); if (v) meta.appendChild(el("span", "tag", v));
-    meta.appendChild(el("span", /\.md$/i.test(path) ? "tag md" : "tag", /\.md$/i.test(path) ? "Guide text" : "Web page"));
+    var kind = /\.csv$/i.test(path) ? "Data file" : /\.py$/i.test(path) ? "Script" : /\.md$/i.test(path) ? "Guide text" : "Web page";
+    meta.appendChild(el("span", /\.md$/i.test(path) ? "tag md" : "tag", kind));
     a.appendChild(meta);
     var note = Q.noteFor(path);
     if (note) a.appendChild(el("span", "note", note));

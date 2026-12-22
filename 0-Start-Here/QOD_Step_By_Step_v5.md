@@ -20,9 +20,9 @@
 
 1. **Python.** Open VS Code, open the Terminal (View menu), and type `python --version` (on a Mac, `python3 --version`). If you get an error, install Python from python.org and tick "Add Python to PATH." The script uses only built-in Python, so nothing else needs installing.
 2. **VS Code** with the Python extension.
-3. **Folder `2-Export-Data-and-Run`.** Put `generate_qod_report_v9.py` in it. This is the folder where you will save your CSV and where the output package first appears.
+3. **Folder [`2-Export-Data-and-Run`](https://github.com/VernonMui/claude-workspace/tree/main/2-Export-Data-and-Run).** Put [`generate_qod_report_v9.py`](https://github.com/VernonMui/claude-workspace/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py) in it. This is the folder where you will save your CSV and where the output package first appears.
 4. **Settings, once.** Open the script and edit the block near the top: `COMPONENT_STEPS` (what each part of the routine asks of students), `SESSIONS_PRACTICED_BEFORE_RECORDING`, and, if you need them, the coverage thresholds, `REPORT_MODE`, `PERCENT_MIN_TOTAL`, and `CONSENTED_STUDENTS` (leave as `None` to include everyone).
-5. **Airtable.** If you have not built it yet, follow `qod_airtable_build_guide_v8.md`. It gives every field, option, and formula, and a test set with known answers.
+5. **Airtable.** If you have not built it yet, follow [`qod_airtable_build_guide_v8.md`](../1-Enter-Data-in-Airtable/qod_airtable_build_guide_v8.md). It gives every field, option, and formula, and a test set with known answers.
 
 ## Part B. Record in Airtable (the entry rules)
 
@@ -75,65 +75,65 @@ If you are both the teacher and the observer, you always know whether you helped
 
 **Step 3. Download.** Click the name of the view and choose **Download CSV**. If you do not see that option, tell me what the menu shows.
 
-**Step 4. Save it in `2-Export-Data-and-Run`.** Give it a name with "QOD" or "Airtable" in it, such as `QOD_S4_Airtable.csv`. Move older CSVs into a folder named `Archive` inside it (make the folder if it is not there). If two CSVs are in the folder, the script uses the most recently saved one and prints its name.
+**Step 4. Save it in [`2-Export-Data-and-Run`](https://github.com/VernonMui/claude-workspace/tree/main/2-Export-Data-and-Run).** Give it a name with "QOD" or "Airtable" in it, such as [`QOD_S4_Airtable.csv`](https://github.com/VernonMui/claude-workspace/blob/main/2-Export-Data-and-Run/QOD_S4_Airtable.csv). Move older CSVs into a folder named `Archive` inside it (make the folder if it is not there). If two CSVs are in the folder, the script uses the most recently saved one and prints its name.
 
 ## Part D. Run the script
 
-**Step 5.** In VS Code, open the `2-Export-Data-and-Run` folder, click `generate_qod_report_v9.py`, and click the Run button (the triangle, top right). *You should see* in the terminal: "Using data file: ...", "Output package written to: ...", and "Researcher checks: N entries flagged."
+**Step 5.** In VS Code, open the [`2-Export-Data-and-Run`](https://github.com/VernonMui/claude-workspace/tree/main/2-Export-Data-and-Run) folder, click [`generate_qod_report_v9.py`](https://github.com/VernonMui/claude-workspace/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py), and click the Run button (the triangle, top right). *You should see* in the terminal: "Using data file: ...", "Output package written to: ...", and "Researcher checks: N entries flagged."
 
-**Step 6.** Move the new `QOD_Output_Package_v9_<csv name>` folder from `2-Export-Data-and-Run` into `3-Results`. Then open its `00_START_HERE_v9.html` in a browser. It lists every file and gives the reading order. The package folder is named after your CSV, so a new export never overwrites an older package.
+**Step 6.** Move the new [`QOD_Output_Package_v9_<csv name>`](https://github.com/VernonMui/claude-workspace/tree/main/3-Results/QOD_Output_Package_v9_QOD_S4_Airtable) folder from [`2-Export-Data-and-Run`](https://github.com/VernonMui/claude-workspace/tree/main/2-Export-Data-and-Run) into [`3-Results`](https://github.com/VernonMui/claude-workspace/tree/main/3-Results). Then open its [`00_START_HERE_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/00_START_HERE_v9.html) in a browser. It lists every file and gives the reading order. The package folder is named after your CSV, so a new export never overwrites an older package.
 
 ## Part E. Use the package: pick what you need, and know what is good to have
 
 The package has three groups. **Group A is what you pick from. Group B teaches you how to use it. Group C is good to have, to check your numbers.**
 
-### Group A. Results and visuals (`1_Results_and_Visuals`)
+### Group A. Results and visuals ([`1_Results_and_Visuals`](https://github.com/VernonMui/claude-workspace/tree/main/3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals))
 
 | If you want to... | Open | What you get |
 |---|---|---|
-| Skim the whole class in one page | `QOD_OnePage_Class_Sheet_v9.html` | Coverage, difficulty, help, and sessions on one page, with no student codes |
-| See every result with a reading key | `QOD_Teacher_Report_v9.html` (and `.md`) | Eight sections, each with a purpose, a weight, a risk, and what it cannot tell you |
-| Pick one question and see its picture | `QOD_Question_Explorer_v9.html` | 14 questions in 7 angles, each beside the chart or table that answers it |
+| Skim the whole class in one page | [`QOD_OnePage_Class_Sheet_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_OnePage_Class_Sheet_v9.html) | Coverage, difficulty, help, and sessions on one page, with no student codes |
+| See every result with a reading key | [`QOD_Teacher_Report_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_Teacher_Report_v9.html) (and `.md`) | Eight sections, each with a purpose, a weight, a risk, and what it cannot tell you |
+| Pick one question and see its picture | [`QOD_Question_Explorer_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_Question_Explorer_v9.html) | 14 questions in 7 angles, each beside the chart or table that answers it |
 
 **The 7 angles in the Question Explorer:** A. Can I trust the record? B. Where do students struggle? C. Who helped, and with what? D. What followed help? E. Did anything change across sessions? F. How widely was it spread? G. What do the notes add?
 
-### Group B. How-to guides (`2_How_To_Guides`)
+### Group B. How-to guides ([`2_How_To_Guides`](https://github.com/VernonMui/claude-workspace/tree/main/3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/2_How_To_Guides))
 
 | If you want to... | Open |
 |---|---|
-| Learn to describe your results in sentences, with examples from your own data | `QOD_Analysis_Guide_v9.html` (eight steps, each with a direction, an example, and a sentence frame) |
-| Get ideas for your class, tied to patterns in your data | `QOD_Classroom_Use_Guide_v9.html` (proposals, not findings) |
+| Learn to describe your results in sentences, with examples from your own data | [`QOD_Analysis_Guide_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/2_How_To_Guides/QOD_Analysis_Guide_v9.html) (eight steps, each with a direction, an example, and a sentence frame) |
+| Get ideas for your class, tied to patterns in your data | [`QOD_Classroom_Use_Guide_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/2_How_To_Guides/QOD_Classroom_Use_Guide_v9.html) (proposals, not findings) |
 
-### Group C. Backend and checks, good to have (`3_Backend_and_Checks`)
+### Group C. Backend and checks, good to have ([`3_Backend_and_Checks`](https://github.com/VernonMui/claude-workspace/tree/main/3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/3_Backend_and_Checks))
 
 | Open | What it is for |
 |---|---|
-| `QOD_Data_Checks_v9.md` | Observation gaps and entries to look at again. Read it before you trust any count. |
-| `QOD_Data_Sheet_v9.html` | The raw data, organized, with student codes. Use it to check a number against the paper sheet. Do not share it. |
+| [`QOD_Data_Checks_v9.md`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/3_Backend_and_Checks/QOD_Data_Checks_v9.md) | Observation gaps and entries to look at again. Read it before you trust any count. |
+| [`QOD_Data_Sheet_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/3_Backend_and_Checks/QOD_Data_Sheet_v9.html) | The raw data, organized, with student codes. Use it to check a number against the paper sheet. Do not share it. |
 
 ## Part F. In what order to read
 
-**Step 7. Check first.** Open `QOD_Data_Checks_v9.md`. Compare each flagged entry and each observation gap with the paper sheets. Change Airtable only if the paper sheet disagrees. If you change anything, write it down in `QOD_Entry_Change_Log_v1.md` (date, row, old value, new value, and why, taken from the paper sheet and not from memory), then go back to Part C, Step 3. A write-up can then say how many entries were corrected and why.
+**Step 7. Check first.** Open [`QOD_Data_Checks_v9.md`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/3_Backend_and_Checks/QOD_Data_Checks_v9.md). Compare each flagged entry and each observation gap with the paper sheets. Change Airtable only if the paper sheet disagrees. If you change anything, write it down in [`QOD_Entry_Change_Log_v1.md`](../2-Export-Data-and-Run/QOD_Entry_Change_Log_v1.md) (date, row, old value, new value, and why, taken from the paper sheet and not from memory), then go back to Part C, Step 3. A write-up can then say how many entries were corrected and why.
 
-**Step 8. Skim.** Open `QOD_OnePage_Class_Sheet_v9.html`.
+**Step 8. Skim.** Open [`QOD_OnePage_Class_Sheet_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_OnePage_Class_Sheet_v9.html).
 
-**Step 9. Read.** Open `QOD_Teacher_Report_v9.html`, sections 1 to 8, in order. Section 1 (coverage) always comes first, because every count depends on how much could be observed. Read the box "What 0, NO, and Not Recorded mean" at the top once. Use **Print or Save as PDF** from the browser if you want paper.
+**Step 9. Read.** Open [`QOD_Teacher_Report_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_Teacher_Report_v9.html), sections 1 to 8, in order. Section 1 (coverage) always comes first, because every count depends on how much could be observed. Read the box "What 0, NO, and Not Recorded mean" at the top once. Use **Print or Save as PDF** from the browser if you want paper.
 
-**Step 10. Ask.** Open `QOD_Question_Explorer_v9.html`. Pick the angles you care about and read only those questions.
+**Step 10. Ask.** Open [`QOD_Question_Explorer_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_Question_Explorer_v9.html). Pick the angles you care about and read only those questions.
 
-**Step 11. Describe.** Open `QOD_Analysis_Guide_v9.html` and follow its eight steps. Copy tables and charts from the Teacher Report. Keep "what it may mean" for a discussion section, not a results section.
+**Step 11. Describe.** Open [`QOD_Analysis_Guide_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/2_How_To_Guides/QOD_Analysis_Guide_v9.html) and follow its eight steps. Copy tables and charts from the Teacher Report. Keep "what it may mean" for a discussion section, not a results section.
 
-**Step 12. Plan for class.** Open `QOD_Classroom_Use_Guide_v9.html`. Read only the blocks that appear. Pick one idea, change one thing, and run QOD again with the same kind of question. Compare using coverage and possible ranges.
+**Step 12. Plan for class.** Open [`QOD_Classroom_Use_Guide_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/2_How_To_Guides/QOD_Classroom_Use_Guide_v9.html). Read only the blocks that appear. Pick one idea, change one thing, and run QOD again with the same kind of question. Compare using coverage and possible ranges.
 
 **Step 13. Archive.** Copy the whole package folder into `Archive` with the session number in its name. Do not overwrite older packages.
 
 ## Part G. Every time you add a session: what to check
 
 * The row count should grow by one session (27 rows for 9 students and 3 components). Session 4 gave 108 rows.
-* `00_START_HERE` should show the new total of opportunities and sessions.
+* [`00_START_HERE`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/00_START_HERE_v9.html) should show the new total of opportunities and sessions.
 * The coverage table has a row for the new session, the charts show every session, and "Can the change between sessions be seen?" gains one column.
 * **Earlier sessions must not change.** Compare Sessions 1 to 3 in the new package with the old package. A difference means something was edited in Airtable.
-* Read `QOD_Data_Checks` for the new session.
+* Read [`QOD_Data_Checks`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/3_Backend_and_Checks/QOD_Data_Checks_v9.md) for the new session.
 * **New data can change statements, not only numbers.** If you write chapters from the results, rewrite them after every new session.
 * If the script stops with a red error, copy the last two lines of the message.
 
@@ -150,15 +150,15 @@ The package has three groups. **Group A is what you pick from. Group B teaches y
 
 ## Part I. The whole kit, and where files live
 
-The **QOD System Package** is everything: the routine and sheet, the Airtable, the script and its output package, and the rules and writing files. The **Output Package** is only the folder the script writes for one run. `README_QOD_File_Map_v7.md` has the folder map, the purpose of every file, the decisions log, and the list of files to give a new AI chat.
+The **QOD System Package** is everything: the routine and sheet, the Airtable, the script and its output package, and the rules and writing files. The **Output Package** is only the folder the script writes for one run. [`README_QOD_File_Map_v7.md`](README_QOD_File_Map_v7.md) has the folder map, the purpose of every file, the decisions log, and the list of files to give a new AI chat.
 
 The folders follow the order of the work:
 
 | Folder | What you do there |
 |---|---|
-| `0-Start-Here` | Read the README and this guide. |
-| `1-Enter-Data-in-Airtable` | Build the Airtable and learn the entry rules (build guide and design spec). |
-| `2-Export-Data-and-Run` | Save the exported CSV and run the script. |
-| `3-Results` | Move the package the script made here, then open it. |
-| `Project-Knowledge` | Researcher only: the rules, decisions, and by-hand checks. |
-| `Thesis` | Researcher only: the Analysis, Results, and Discussion drafts. |
+| [`0-Start-Here`](https://github.com/VernonMui/claude-workspace/tree/main/0-Start-Here) | Read the README and this guide. |
+| [`1-Enter-Data-in-Airtable`](https://github.com/VernonMui/claude-workspace/tree/main/1-Enter-Data-in-Airtable) | Build the Airtable and learn the entry rules (build guide and design spec). |
+| [`2-Export-Data-and-Run`](https://github.com/VernonMui/claude-workspace/tree/main/2-Export-Data-and-Run) | Save the exported CSV and run the script. |
+| [`3-Results`](https://github.com/VernonMui/claude-workspace/tree/main/3-Results) | Move the package the script made here, then open it. |
+| [`Project-Knowledge`](https://github.com/VernonMui/claude-workspace/tree/main/Project-Knowledge) | Researcher only: the rules, decisions, and by-hand checks. |
+| [`Thesis`](https://github.com/VernonMui/claude-workspace/tree/main/Thesis) | Researcher only: the Analysis, Results, and Discussion drafts. |
