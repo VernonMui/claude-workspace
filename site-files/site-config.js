@@ -5,7 +5,7 @@
 
 window.SITE = {
   owner: "VernonMui",
-  repo: "claude-workspace",
+  repo: "qod-kit",
   branch: "main",
 
   folders: [

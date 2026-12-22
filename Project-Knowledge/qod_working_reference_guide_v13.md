@@ -99,7 +99,7 @@ Rules, principles, connections, and rationales from our working sessions. v13 ad
 * **Report thresholds:** at least 4 difficulty events, a code in more than half of them, code in at least 2 sessions. These are reporting conventions. Recurrence is not a stable trait.
 * **Report form:** observed pattern, possible interpretation, limits and questions, plus a standing footer. Rule-based fixed templates (same data, same text). Component-level by default; no tier labels; consent gate; codes only.
 * **Lite protocol:** record only when support occurs, plus a tally strip for denominators; pre-specified decision rules; report coding time and second-observer agreement on a subset.
-* **Data workflow:** Observations are entered in Airtable (Opportunities table) and exported as CSV. The Python script [`generate_qod_report_v9.py`](https://github.com/VernonMui/claude-workspace/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py) reads the CSV and writes an organized output package (results and visuals, how-to guides, backend and checks, and a Start Here page). The current data hold 108 opportunities (4 sessions x 9 focal students x 3 components); Sessions 1 to 3 were the pilot. A paper sheet is the original record; compare Airtable against it when a check flags an entry.
+* **Data workflow:** Observations are entered in Airtable (Opportunities table) and exported as CSV. The Python script [`generate_qod_report_v9.py`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py) reads the CSV and writes an organized output package (results and visuals, how-to guides, backend and checks, and a Start Here page). The current data hold 108 opportunities (4 sessions x 9 focal students x 3 components); Sessions 1 to 3 were the pilot. A paper sheet is the original record; compare Airtable against it when a check flags an entry.
 
 ## 6\. Decisions made in this version (reasons are in README_QOD_File_Map.md)
 
@@ -161,7 +161,7 @@ Rules, principles, connections, and rationales from our working sessions. v13 ad
 * **Sessions already reported must not change** when a new session is added. Compare Sessions 1 to 3 in the new package with the old package. In the Session 4 export they matched, apart from two function letters you added in Airtable and "No" becoming "NO."
 * **New data can overturn statements, not only numbers.** After Session 4, no code predominated in synthesis, the difficulty was no longer concentrated in a few students, understanding-type difficulty (U) fell in individual response, and peer help fell. The Results, Analysis, and Discussion drafts were rewritten, not just refreshed. Do this after every new session.
 * **A new data check came from the run:** initial performance not recorded although both support levels were judged. The script and the Airtable Entry check both flag it.
-* **Output packages are named by data file** ([`QOD_Output_Package_v9_<csv name>`](https://github.com/VernonMui/claude-workspace/tree/main/3-Results/QOD_Output_Package_v9_QOD_S4_Airtable), with the script's version), so a new export never overwrites an older package.
+* **Output packages are named by data file** ([`QOD_Output_Package_v9_<csv name>`](https://github.com/VernonMui/qod-kit/tree/main/3-Results/QOD_Output_Package_v9_QOD_S4_Airtable), with the script's version), so a new export never overwrites an older package.
 * **The Airtable build guide, the design spec, and the script must agree.** The build guide's test data are checked by running them through the script.
 
 ## 13\. What the entry-rule check taught (after Session 4)
@@ -215,16 +215,16 @@ Put this section in front of a new chat. A short copy is in [`QOD_Project_Instru
 
 These are my rules, in my words. I have not verified from this chat that the repository can be reached, so nothing here has been tested.
 
-1. **Workspace:** All project files live in my private GitHub repository `VernonMui/claude-workspace`.
-2. **Core Reference Context ([`Project-Knowledge/`](https://github.com/VernonMui/claude-workspace/tree/main/Project-Knowledge)):** Whenever I ask you to analyze data, generate new content, or move forward with a task, automatically inspect and read the relevant files inside [`Project-Knowledge/`](https://github.com/VernonMui/claude-workspace/tree/main/Project-Knowledge) first so your work aligns with my background context and rules.
-3. **Dynamic Working Folders:** All other folders in `claude-workspace` (such as [`Thesis/`](https://github.com/VernonMui/claude-workspace/tree/main/Thesis) or any new folders I add later) are active working folders. Before creating, reading, or updating any file, scan the repository directory tree to locate the matching file or subfolder automatically.
+1. **Workspace:** All project files live in my private GitHub repository `VernonMui/qod-kit`.
+2. **Core Reference Context ([`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge)):** Whenever I ask you to analyze data, generate new content, or move forward with a task, automatically inspect and read the relevant files inside [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) first so your work aligns with my background context and rules.
+3. **Dynamic Working Folders:** All other folders in `qod-kit` (such as [`Thesis/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis) or any new folders I add later) are active working folders. Before creating, reading, or updating any file, scan the repository directory tree to locate the matching file or subfolder automatically.
 4. **Saving & Updating:** Whenever I ask to save or iterate on `.md` or `.html` files, update the existing file directly in place inside its matching subfolder with a clear commit message (or ask me which folder to place it in if creating a brand-new topic).
 
 **Where these rules go.** Rules that must apply in every chat belong in the Claude Project Instructions, because instructions are applied to every chat in the project. A document is only used when the chat opens or searches it, so a rule kept only in a document can be missed. This guide keeps the full text (so it travels with the files and a new reader can see why), and [`QOD_Project_Instructions_v3.md`](QOD_Project_Instructions_v3.md) holds the short text to paste into the Project Instructions field. The field was empty when this guide was written.
 
 **One conflict to settle (default shown).** Rule 4 says to update a file in place. Section 10 says every updated file gets a new version number in its name. The default in this guide: inside the repository, the file name stays the same, git keeps the older versions, and the version number is raised inside the file and in the commit message. Files delivered in a chat still get a new version number in the name. If you want version numbers in repository file names too, change rule 4 to say so.
 
-**One thing to keep single.** The same guide can sit in the repository ([`Project-Knowledge/`](https://github.com/VernonMui/claude-workspace/tree/main/Project-Knowledge)) and in the Claude Project documents. Pick one as the master and delete or replace the other, or the two will drift apart. The Project document `qod_working_reference_guide (v5) with Test Data - done.md` is an old copy.
+**One thing to keep single.** The same guide can sit in the repository ([`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge)) and in the Claude Project documents. Pick one as the master and delete or replace the other, or the two will drift apart. The Project document `qod_working_reference_guide (v5) with Test Data - done.md` is an old copy.
 
 ## 16\. The QOD System Package
 
@@ -232,13 +232,13 @@ These are my rules, in my words. I have not verified from this chat that the rep
 
 1. **The routine and the sheet:** the three components and the paper observation sheet (instrument v4).
 2. **The data entry:** the Airtable (build guide v8) and the entry rules (design spec v15, section 3).
-3. **The report engine:** the script ([`generate_qod_report_v9.py`](https://github.com/VernonMui/claude-workspace/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py)), the exported CSV, and the Output Package it writes.
+3. **The report engine:** the script ([`generate_qod_report_v9.py`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py)), the exported CSV, and the Output Package it writes.
 4. **The rules and writing:** this guide, the design spec, the question rules, and the thesis drafts.
 
 **Where the files live (folders in workflow order).**
 
 ```
-claude-workspace/
+qod-kit/
   0-Start-Here/               README_QOD_File_Map_v7.md, QOD_Step_By_Step_v5.md
   1-Enter-Data-in-Airtable/   qod_airtable_build_guide_v8.md, qod_report_design_spec_v15.md
   2-Export-Data-and-Run/      generate_qod_report_v9.py, QOD_S4_Airtable.csv, QOD_Entry_Change_Log_v1.md
@@ -248,12 +248,12 @@ claude-workspace/
   Thesis/                     Analysis/, Results/, Discussion/
 ```
 
-**In the repository (set up 2026-12-20).** The rules and background files are the core reference context, so they sit in [`Project-Knowledge/`](https://github.com/VernonMui/claude-workspace/tree/main/Project-Knowledge). The thesis drafts sit in [`Thesis/`](https://github.com/VernonMui/claude-workspace/tree/main/Thesis). The script writes each new output package next to itself, in [`2-Export-Data-and-Run/`](https://github.com/VernonMui/claude-workspace/tree/main/2-Export-Data-and-Run); move it into [`3-Results/`](https://github.com/VernonMui/claude-workspace/tree/main/3-Results). Folder names have no spaces so that they work in Git and in VS Code.
+**In the repository (set up 2026-12-20).** The rules and background files are the core reference context, so they sit in [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge). The thesis drafts sit in [`Thesis/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis). The script writes each new output package next to itself, in [`2-Export-Data-and-Run/`](https://github.com/VernonMui/qod-kit/tree/main/2-Export-Data-and-Run); move it into [`3-Results/`](https://github.com/VernonMui/qod-kit/tree/main/3-Results). Folder names have no spaces so that they work in Git and in VS Code.
 
 **What to give a new chat.**
 
 * **Always:** this guide (v13), the design spec (v15), the Airtable build guide (v8), the README (v7), the script (v9), and the latest CSV. The guide carries the talking rules (section 14), so the chat starts with them.
 * **When you run QOD:** [`QOD_Step_By_Step_v5.md`](../0-Start-Here/QOD_Step_By_Step_v5.md).
 * **When you work on the question wording or check counts by hand:** [`qod_report_questions_scenarios_v5.md`](qod_report_questions_scenarios_v5.md) and [`qod_paper_reporting_process_v3.md`](qod_paper_reporting_process_v3.md).
-* **When you write chapters:** the thesis drafts in [`Thesis`](https://github.com/VernonMui/claude-workspace/tree/main/Thesis) (Analysis v3, Results v6, Discussion v5), [`QOD_Entry_Change_Log_v1.md`](../2-Export-Data-and-Run/QOD_Entry_Change_Log_v1.md) for the Methods, and the literature review.
+* **When you write chapters:** the thesis drafts in [`Thesis`](https://github.com/VernonMui/qod-kit/tree/main/Thesis) (Analysis v3, Results v6, Discussion v5), [`QOD_Entry_Change_Log_v1.md`](../2-Export-Data-and-Run/QOD_Entry_Change_Log_v1.md) for the Methods, and the literature review.
 * **Not needed:** the Output Package (the script rebuilds it from the CSV), and any retired version.

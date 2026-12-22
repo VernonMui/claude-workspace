@@ -1,6 +1,6 @@
 # Discussion: draft (v5)
 
-**How to use this draft.** This is where interpretation lives. The Results chapter (the Results chapter draft) reports what was found; this chapter says what it may mean. Every interpretation carries "may" and a limit. It is written from the four-session data in the corrected export ([`QOD_S4_Airtable.csv`](https://github.com/VernonMui/claude-workspace/blob/main/2-Export-Data-and-Run/QOD_S4_Airtable.csv)). Rewrite each sentence in your own voice. Text in [brackets] is yours to supply. Citations are from your literature review and must be checked against the articles before you use them.
+**How to use this draft.** This is where interpretation lives. The Results chapter (the Results chapter draft) reports what was found; this chapter says what it may mean. Every interpretation carries "may" and a limit. It is written from the four-session data in the corrected export ([`QOD_S4_Airtable.csv`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/QOD_S4_Airtable.csv)). Rewrite each sentence in your own voice. Text in [brackets] is yours to supply. Citations are from your literature review and must be checked against the articles before you use them.
 
 ## 5.1 Answering the research question
 

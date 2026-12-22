@@ -25,9 +25,9 @@ I am Vernon Mui. I teach Grade 3 English at a private elementary school in Seoul
 10. Keep rules and plans in documents so adjustments happen there and not in the chat.
 
 **Repository and folder rules**
-1. Workspace: All project files live in my private GitHub repository `VernonMui/claude-workspace`.
-2. Core Reference Context ([`Project-Knowledge/`](https://github.com/VernonMui/claude-workspace/tree/main/Project-Knowledge)): Whenever I ask you to analyze data, generate new content, or move forward with a task, automatically inspect and read the relevant files inside [`Project-Knowledge/`](https://github.com/VernonMui/claude-workspace/tree/main/Project-Knowledge) first so your work aligns with my background context and rules.
-3. Dynamic Working Folders: All other folders in `claude-workspace` (such as [`Thesis/`](https://github.com/VernonMui/claude-workspace/tree/main/Thesis) or any new folders I add later) are active working folders. Before creating, reading, or updating any file, scan the repository directory tree to locate the matching file or subfolder automatically.
+1. Workspace: All project files live in my private GitHub repository `VernonMui/qod-kit`.
+2. Core Reference Context ([`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge)): Whenever I ask you to analyze data, generate new content, or move forward with a task, automatically inspect and read the relevant files inside [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) first so your work aligns with my background context and rules.
+3. Dynamic Working Folders: All other folders in `qod-kit` (such as [`Thesis/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis) or any new folders I add later) are active working folders. Before creating, reading, or updating any file, scan the repository directory tree to locate the matching file or subfolder automatically.
 4. Saving & Updating: Whenever I ask to save or iterate on `.md` or `.html` files, update the existing file directly in place inside its matching subfolder with a clear commit message (or ask me which folder to place it in if creating a brand-new topic).
 
 ---

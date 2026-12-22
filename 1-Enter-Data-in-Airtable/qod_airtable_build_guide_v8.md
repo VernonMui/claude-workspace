@@ -2,7 +2,7 @@
 
 **Purpose:** lets someone build the QOD Airtable from scratch, so that its export works with the Python report script.
 **How it helps:** every field name, option, and formula below matches the real export, and the test data has known expected counts.
-**Where it serves:** the folder [`1-Enter-Data-in-Airtable`](https://github.com/VernonMui/claude-workspace/tree/main/1-Enter-Data-in-Airtable). Share it with [`qod_report_design_spec_v15.md`](qod_report_design_spec_v15.md) and ask an AI to walk the builder through it step by step.
+**Where it serves:** the folder [`1-Enter-Data-in-Airtable`](https://github.com/VernonMui/qod-kit/tree/main/1-Enter-Data-in-Airtable). Share it with [`qod_report_design_spec_v15.md`](qod_report_design_spec_v15.md) and ask an AI to walk the builder through it step by step.
 
 **What was checked, and what was not.** I cannot build inside an Airtable account. I checked this guide four ways: the field names match the headers of a real 108-row export; the old Entry check formula, rewritten in Python, reproduced Airtable's own "OK" on all 108 rows; the new Entry check formula (section 2), rewritten in Python, flags 12 of the 108 rows (15 entries in the script's checks file, because some rows have more than one problem), and those are the rows that break the rules in section 1; and the test data in section 5 gives every expected count when run through the Python report script. The formulas and the automations in section 6 still need a test inside Airtable (section 5 shows how).
 
@@ -11,7 +11,7 @@
 * **One wide Opportunities table.** One record is one student, one component, one session. It mirrors the paper sheet and needs no rollups. With 9 focal students and 3 components, each session adds 27 records.
 * **Difficulty is observer-side.** Observable Difficulty is recorded once per opportunity, whether or not anyone helped. Support Level, Support Function, and Response After Support are recorded separately for Teacher and Peer.
 * **Units:** *opportunity* (student, component, session); *support event* (a teacher or peer entry with level 1 or higher); *difficulty event* (an opportunity with at least one difficulty code); *student*. Name the unit in every sentence.
-* **The report engine is the Python script.** You export a CSV from Airtable and run [`generate_qod_report_v9.py`](https://github.com/VernonMui/claude-workspace/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py). Airtable holds the data and the entry checks. It does not write the report.
+* **The report engine is the Python script.** You export a CSV from Airtable and run [`generate_qod_report_v9.py`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py). Airtable holds the data and the entry checks. It does not write the report.
 
 ## 1. Tables and fields
 
@@ -116,7 +116,7 @@ The Python script does not read the consent checkbox. It relies on the export vi
 
 ## 4. Export
 
-Open the Export for analysis view, click the view name, and choose Download CSV. Save it next to the script, with "QOD" or "Airtable" in the file name (for example [`QOD_S4_Airtable.csv`](https://github.com/VernonMui/claude-workspace/blob/main/2-Export-Data-and-Run/QOD_S4_Airtable.csv)). See [`QOD_Step_By_Step_v5.md`](../0-Start-Here/QOD_Step_By_Step_v5.md).
+Open the Export for analysis view, click the view name, and choose Download CSV. Save it next to the script, with "QOD" or "Airtable" in the file name (for example [`QOD_S4_Airtable.csv`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/QOD_S4_Airtable.csv)). See [`QOD_Step_By_Step_v5.md`](../0-Start-Here/QOD_Step_By_Step_v5.md).
 
 ## 5. Test the whole chain (HYPOTHETICAL data)
 
