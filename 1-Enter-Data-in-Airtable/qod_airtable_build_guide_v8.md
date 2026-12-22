@@ -99,9 +99,9 @@ IF(AND({Peer event}=1,LEN(ARRAYJOIN({Peer Support Function}))=0),"REVIEW: peer f
 "OK"))))))))))
 ```
 
-**What is new in this formula (compared with v6).** Two changes:
+**How this formula works.**
 
-* **The messages say what is wrong.** v6 showed "CHECK TEACHER ROW" for every teacher problem, so it was not clear whether the formula or the entry was wrong. Now each message states the rule, for example: "CHECK TEACHER: level 0 means no help was given, so the response must be Loop and the function blank."
+* **The messages say what is wrong.** Each message states the rule, for example: "CHECK TEACHER: level 0 means no help was given, so the response must be Loop and the function blank."
 * **A function letter on a level NO row is flagged**, the same as on a level 0 row. A letter records what help was about, so it belongs only where help was given.
 
 **What the messages mean.** CHECK means a rule in section 1 was broken, so fix the entry. The message tells you which rule. If it says the function must be blank, the Teacher or Peer Support Function field has a letter that does not belong on that row. REVIEW means compare with the paper sheet. It may be fine, and if so, a short note in Factual Notes explains it. OK means nothing was flagged. The Python script lists the same entries in its researcher checks file.
@@ -212,36 +212,3 @@ Turn each one on after you test it (below).
 * **Free plan:** 1,000 records per base. At 27 records per session (9 students x 3 components), that lasts about 37 sessions.
 * **Privacy:** codes only. Keep the key outside Airtable. Export only students with confirmed consent.
 * **Versions:** record the instrument version in Sessions, and do not pool v2 or v3 rows without the crosswalk in the design spec.
-
-## 9. What changed
-
-**From v7 to v8**
-
-* Only file names changed: the Step by Step is v5, the design spec is v15, and the folder is `1_Airtable_Setup_and_Entry`. The formulas, rules, and test data are the same as v7.
-
-**From v6 to v7**
-
-* Rule 2 and rule 4 now say what 0 and NO mean in the observer's terms, with one question to ask for each source: "Was I able to see whether this source helped?" A level of 0 is also correct when you saw a difficulty, did not help, and did not see how it ended.
-* New in section 1: a table of the three things that can go unseen (first attempt, whether a source helped, what followed help), plus the one thing no field records (what followed a difficulty that had no help).
-* **A function letter on a level 0 or level NO row is an error.** The letter records what help was about. The difficulty goes in Observable Difficulty.
-* The Entry check formula has specific messages (section 2), and a function letter on a level NO row is flagged. Test rows were updated and a sixth row added (section 5).
-* Section 6: the automations cannot decide between 0 and NO.
-* The script is now [`generate_qod_report_v9.py`](https://github.com/VernonMui/claude-workspace/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py), and the Step by Step is v4.
-
-**From v5 to v6**
-
-* The entry rules are now written as six numbered rules (section 1), and the Entry check, the script, and the automations all follow them.
-* **Level NO now needs the response NO.** Loop is only for support level 0. Before, the response on a NO row could be NO or Loop.
-* **Initial Performance Not Recorded now needs both levels NO.** The Entry check flags it when either level is not NO (before, only when both were judged), and the message is CHECK, not REVIEW.
-* The Entry check formula was replaced (section 2). It gained one rule (level NO needs response NO) and changed one (Not Recorded).
-* The test data row "Session 3, S05" now has the response NO. Expected counts are unchanged.
-* New: five rows that should trigger the Entry check (section 5), and optional automations (section 6).
-* The script is now [`generate_qod_report_v9.py`](https://github.com/VernonMui/claude-workspace/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py), and the Step by Step is v3.
-
-**From v4 to v5**
-
-* Added the Class field, the Consent confirmed lookup, and the Export for analysis view.
-* Matched field and option names to the real export (Difficulty Observed, Unsupported Difficulty, Not Recorded) and gave the exact primary-field formula.
-* Function letters: no limit. A blank function at level 1 or higher is a REVIEW, not an error.
-* Changed the numbers for 9 students (27 records per session, about 37 sessions on the free plan).
-* Removed the in-Airtable JavaScript report script. It was untested, its code had been corrupted by formatting, and the Python script replaces it. Section 5 tests the whole chain instead.

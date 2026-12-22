@@ -55,7 +55,7 @@ window.SITE = {
     "README_QOD_File_Map": "A map of every file, plus the log of decisions made along the way.",
     "qod_airtable_build_guide": "How to build the Airtable table so its export works with the results program.",
     "qod_report_design_spec": "The rules for filling in each box (what 0, NO, and Loop mean).",
-    "QOD_Entry_Change_Log": "The 11 entries corrected before the latest export, and why.",
+    "QOD_Entry_Change_Log": "The 13 entries that differ from what was first recorded, and why.",
     "00_START_HERE": "The front page of the results: what each file is for and the order to read them.",
     "QOD_Data_Checks": "Observation gaps and entries worth checking again against the paper sheets.",
     "QOD_OnePage_Class_Sheet": "The whole class on one page, with no student codes.",

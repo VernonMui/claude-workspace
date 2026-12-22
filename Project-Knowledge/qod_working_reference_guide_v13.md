@@ -194,7 +194,7 @@ Put this section in front of a new chat. A short copy is in [`QOD_Project_Instru
 5. For a multi-part paragraph, rewrite the whole paragraph and put the changed words in bold.
 6. Prefer a complete recreated file over small edits spread across messages.
 7. Every updated file gets a new version number in its name, including the README. A file that did not change keeps its name. (Inside the GitHub repository, see section 15.)
-8. After an update, end with a plain list of what changed.
+8. Documents hold the current content only, with no change history. Data corrections go in the Entry Change Log.
 
 **How to ask**
 

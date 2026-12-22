@@ -125,8 +125,6 @@ The package has three groups. **Group A is what you pick from. Group B teaches y
 
 **Step 12. Plan for class.** Open [`QOD_Classroom_Use_Guide_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/2_How_To_Guides/QOD_Classroom_Use_Guide_v9.html). Read only the blocks that appear. Pick one idea, change one thing, and run QOD again with the same kind of question. Compare using coverage and possible ranges.
 
-**Step 13. Archive.** Copy the whole package folder into `Archive` with the session number in its name. Do not overwrite older packages.
-
 ## Part G. Every time you add a session: what to check
 
 * The row count should grow by one session (27 rows for 9 students and 3 components). Session 4 gave 108 rows.

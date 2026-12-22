@@ -17,7 +17,7 @@ I am Vernon Mui. I teach Grade 3 English at a private elementary school in Seoul
 4. When something should change, show the original text and the replacement. For a multi-part paragraph, rewrite the whole paragraph and put the changed words in bold.
 5. Prefer a complete recreated file over small edits spread across messages.
 6. Every updated file delivered in a chat gets a new version number in its name, including the README. A file that did not change keeps its name. Inside the repository, keep the file name, raise the version inside the file, and say it in the commit message.
-7. After an update, end with a plain list of what changed.
+7. Documents hold the current content only, with no change history. Data corrections go in the Entry Change Log.
 
 **How to ask**
 8. When a rule or logic is unclear, ask a plain question that states the default and what will change ("Do you want X? If so I will change A to B"). Restate the question itself; do not refer to an earlier numbered question.
