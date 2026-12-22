@@ -5,7 +5,7 @@ Every entry that differs between what was first recorded and the current data (`
 | # | Session | Student | Component | First recorded → now | Why |
 |---|---|---|---|---|---|
 | 1 | 1 | S04 | Synthesis | Teacher and peer level: NO → 0 | No help was seen, so the level is 0, not NO |
-| 2 | 1 | S05 | Structured peer interaction | Teacher function: blank → M | [add] |
+| 2 | 1 | S05 | Structured peer interaction | Teacher function: blank → M | Added after the session to describe the help given |
 | 3 | 1 | S05 | Synthesis | Peer function: blank → L | Help was given and its function was seen |
 | 4 | 1 | S07 | Synthesis | Peer response: Loop → NO | Initial performance was Not Recorded, so levels and responses must be NO |
 | 5 | 1 | S08 | Individual response | Teacher level: NO → 0 | No help was seen, so the level is 0, not NO |
@@ -13,12 +13,10 @@ Every entry that differs between what was first recorded and the current data (`
 | 7 | 1 | S09 | Individual response | Teacher level: NO → 0; function: T → blank | Difficulty seen and no help given, so the level is 0 with no function letter |
 | 8 | 2 | S07 | Synthesis | Teacher level: NO → 0 | No help was seen, so the level is 0, not NO |
 | 9 | 3 | S01 | Synthesis | Peer level: NO → 0 | No help was seen, so the level is 0, not NO |
-| 10 | 3 | S06 | Individual response | Teacher function: blank → L,M | [add] |
+| 10 | 3 | S06 | Individual response | Teacher function: blank → L,M | Added after the session from memory. Support was given, and the Entry check requires a function letter |
 | 11 | 4 | S05 | Structured peer interaction | Teacher and peer level: 0 → NO; responses: Loop → NO | Initial performance was Not Recorded, so levels and responses must be NO |
 | 12 | 4 | S06 | Structured peer interaction | Teacher and peer level: 0 → NO; responses: Loop → NO | Initial performance was Not Recorded, so levels and responses must be NO |
 | 13 | 4 | S07 | Structured peer interaction | Teacher and peer level: 0 → NO; responses: Loop → NO | Initial performance was Not Recorded, so levels and responses must be NO |
-
-**[add]** marks a reason still to be filled in from the paper sheet.
 
 ## What these changes did to the counts
 
